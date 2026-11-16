@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple B - Central Chamber"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple B - Central Chamber",
+                "hosted_item": "explain-mirror-temple-b---central-chamber"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple B - Through the Mirror"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple B - Through the Mirror",
+                "hosted_item": "explain-mirror-temple-b---through-the-mirror"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple B - Mix Master"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple B - Mix Master",
+                "hosted_item": "explain-mirror-temple-b---mix-master"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",

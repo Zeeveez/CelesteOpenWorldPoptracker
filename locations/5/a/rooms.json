@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-00x"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-00x",
+                "hosted_item": "explain-mirror-temple-a---room-a-00x"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-00b"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-00b",
+                "hosted_item": "explain-mirror-temple-a---room-a-00b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-00d"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-00d",
+                "hosted_item": "explain-mirror-temple-a---room-a-00d"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -78,6 +90,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-00c"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-00c",
+                "hosted_item": "explain-mirror-temple-a---room-a-00c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -102,6 +118,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-00"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-00",
+                "hosted_item": "explain-mirror-temple-a---room-a-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -126,6 +146,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-01"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-01",
+                "hosted_item": "explain-mirror-temple-a---room-a-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -150,6 +174,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-02"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-02",
+                "hosted_item": "explain-mirror-temple-a---room-a-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -174,6 +202,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-03"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-03",
+                "hosted_item": "explain-mirror-temple-a---room-a-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -198,6 +230,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-04"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-04",
+                "hosted_item": "explain-mirror-temple-a---room-a-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -222,6 +258,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-05"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-05",
+                "hosted_item": "explain-mirror-temple-a---room-a-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -246,6 +286,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-06"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-06",
+                "hosted_item": "explain-mirror-temple-a---room-a-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -270,6 +314,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-07"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-07",
+                "hosted_item": "explain-mirror-temple-a---room-a-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -294,6 +342,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-08"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-08",
+                "hosted_item": "explain-mirror-temple-a---room-a-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -318,6 +370,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-10"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-10",
+                "hosted_item": "explain-mirror-temple-a---room-a-10"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -342,6 +398,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-09"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-09",
+                "hosted_item": "explain-mirror-temple-a---room-a-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -366,6 +426,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-11"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-11",
+                "hosted_item": "explain-mirror-temple-a---room-a-11"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -390,6 +454,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-12"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-12",
+                "hosted_item": "explain-mirror-temple-a---room-a-12"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -414,6 +482,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-15"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-15",
+                "hosted_item": "explain-mirror-temple-a---room-a-15"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -438,6 +510,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-14"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-14",
+                "hosted_item": "explain-mirror-temple-a---room-a-14"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -462,6 +538,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-13"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-13",
+                "hosted_item": "explain-mirror-temple-a---room-a-13"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -486,6 +566,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-00"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-00",
+                "hosted_item": "explain-mirror-temple-a---room-b-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -510,6 +594,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-18"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-18",
+                "hosted_item": "explain-mirror-temple-a---room-b-18"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -534,6 +622,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-01"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-01",
+                "hosted_item": "explain-mirror-temple-a---room-b-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -558,6 +650,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-01c"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-01c",
+                "hosted_item": "explain-mirror-temple-a---room-b-01c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -582,6 +678,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-20"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-20",
+                "hosted_item": "explain-mirror-temple-a---room-b-20"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -606,6 +706,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-21"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-21",
+                "hosted_item": "explain-mirror-temple-a---room-b-21"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -630,6 +734,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-01b"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-01b",
+                "hosted_item": "explain-mirror-temple-a---room-b-01b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -654,6 +762,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-02"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-02",
+                "hosted_item": "explain-mirror-temple-a---room-b-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -678,6 +790,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-03"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-03",
+                "hosted_item": "explain-mirror-temple-a---room-b-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -702,6 +818,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-05"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-05",
+                "hosted_item": "explain-mirror-temple-a---room-b-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -726,6 +846,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-04"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-04",
+                "hosted_item": "explain-mirror-temple-a---room-b-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -750,6 +874,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-07"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-07",
+                "hosted_item": "explain-mirror-temple-a---room-b-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -774,6 +902,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-08"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-08",
+                "hosted_item": "explain-mirror-temple-a---room-b-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -798,6 +930,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-09"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-09",
+                "hosted_item": "explain-mirror-temple-a---room-b-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -822,6 +958,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-10"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-10",
+                "hosted_item": "explain-mirror-temple-a---room-b-10"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -846,6 +986,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-11"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-11",
+                "hosted_item": "explain-mirror-temple-a---room-b-11"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -870,6 +1014,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-12"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-12",
+                "hosted_item": "explain-mirror-temple-a---room-b-12"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -894,6 +1042,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-13"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-13",
+                "hosted_item": "explain-mirror-temple-a---room-b-13"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -918,6 +1070,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-17"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-17",
+                "hosted_item": "explain-mirror-temple-a---room-b-17"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -942,6 +1098,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-22"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-22",
+                "hosted_item": "explain-mirror-temple-a---room-b-22"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -966,6 +1126,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-06"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-06",
+                "hosted_item": "explain-mirror-temple-a---room-b-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -990,6 +1154,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-19"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-19",
+                "hosted_item": "explain-mirror-temple-a---room-b-19"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1014,6 +1182,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-14"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-14",
+                "hosted_item": "explain-mirror-temple-a---room-b-14"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1038,6 +1210,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-15"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-15",
+                "hosted_item": "explain-mirror-temple-a---room-b-15"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1062,6 +1238,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-16"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-16",
+                "hosted_item": "explain-mirror-temple-a---room-b-16"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1086,6 +1266,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room void"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room void",
+                "hosted_item": "explain-mirror-temple-a---room-void"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1110,6 +1294,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room c-00"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room c-00",
+                "hosted_item": "explain-mirror-temple-a---room-c-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1134,6 +1322,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room c-01"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room c-01",
+                "hosted_item": "explain-mirror-temple-a---room-c-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1158,6 +1350,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room c-01b"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room c-01b",
+                "hosted_item": "explain-mirror-temple-a---room-c-01b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1182,6 +1378,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room c-01c"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room c-01c",
+                "hosted_item": "explain-mirror-temple-a---room-c-01c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1206,6 +1406,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room c-08b"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room c-08b",
+                "hosted_item": "explain-mirror-temple-a---room-c-08b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1230,6 +1434,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room c-08"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room c-08",
+                "hosted_item": "explain-mirror-temple-a---room-c-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1254,6 +1462,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room c-10"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room c-10",
+                "hosted_item": "explain-mirror-temple-a---room-c-10"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1278,6 +1490,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room c-12"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room c-12",
+                "hosted_item": "explain-mirror-temple-a---room-c-12"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1302,6 +1518,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room c-07"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room c-07",
+                "hosted_item": "explain-mirror-temple-a---room-c-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1326,6 +1546,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room c-11"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room c-11",
+                "hosted_item": "explain-mirror-temple-a---room-c-11"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1350,6 +1574,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room c-09"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room c-09",
+                "hosted_item": "explain-mirror-temple-a---room-c-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1374,6 +1602,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room c-13"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room c-13",
+                "hosted_item": "explain-mirror-temple-a---room-c-13"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1398,6 +1630,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-00"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-00",
+                "hosted_item": "explain-mirror-temple-a---room-d-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1422,6 +1658,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-01"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-01",
+                "hosted_item": "explain-mirror-temple-a---room-d-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1446,6 +1686,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-09"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-09",
+                "hosted_item": "explain-mirror-temple-a---room-d-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1470,6 +1714,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-04"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-04",
+                "hosted_item": "explain-mirror-temple-a---room-d-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1494,6 +1742,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-05"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-05",
+                "hosted_item": "explain-mirror-temple-a---room-d-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1518,6 +1770,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-06"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-06",
+                "hosted_item": "explain-mirror-temple-a---room-d-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1542,6 +1798,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-07"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-07",
+                "hosted_item": "explain-mirror-temple-a---room-d-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1566,6 +1826,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-02"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-02",
+                "hosted_item": "explain-mirror-temple-a---room-d-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1590,6 +1854,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-03"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-03",
+                "hosted_item": "explain-mirror-temple-a---room-d-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1614,6 +1882,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-15"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-15",
+                "hosted_item": "explain-mirror-temple-a---room-d-15"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1638,6 +1910,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-13"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-13",
+                "hosted_item": "explain-mirror-temple-a---room-d-13"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1662,6 +1938,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-19"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-19",
+                "hosted_item": "explain-mirror-temple-a---room-d-19"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1686,6 +1966,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-19b"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-19b",
+                "hosted_item": "explain-mirror-temple-a---room-d-19b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1710,6 +1994,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-10"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-10",
+                "hosted_item": "explain-mirror-temple-a---room-d-10"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1734,6 +2022,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-20"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-20",
+                "hosted_item": "explain-mirror-temple-a---room-d-20"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1758,6 +2050,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room e-00"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room e-00",
+                "hosted_item": "explain-mirror-temple-a---room-e-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1782,6 +2078,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room e-01"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room e-01",
+                "hosted_item": "explain-mirror-temple-a---room-e-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1806,6 +2106,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room e-02"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room e-02",
+                "hosted_item": "explain-mirror-temple-a---room-e-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1830,6 +2134,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room e-03"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room e-03",
+                "hosted_item": "explain-mirror-temple-a---room-e-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1854,6 +2162,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room e-04"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room e-04",
+                "hosted_item": "explain-mirror-temple-a---room-e-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1878,6 +2190,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room e-06"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room e-06",
+                "hosted_item": "explain-mirror-temple-a---room-e-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1902,6 +2218,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room e-05"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room e-05",
+                "hosted_item": "explain-mirror-temple-a---room-e-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1926,6 +2246,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room e-07"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room e-07",
+                "hosted_item": "explain-mirror-temple-a---room-e-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1950,6 +2274,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room e-08"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room e-08",
+                "hosted_item": "explain-mirror-temple-a---room-e-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1974,6 +2302,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room e-09"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room e-09",
+                "hosted_item": "explain-mirror-temple-a---room-e-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1998,6 +2330,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room e-10"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room e-10",
+                "hosted_item": "explain-mirror-temple-a---room-e-10"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2022,6 +2358,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room e-11"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room e-11",
+                "hosted_item": "explain-mirror-temple-a---room-e-11"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",

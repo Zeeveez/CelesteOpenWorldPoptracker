@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Prologue - Room -1"
                 ]
+            },
+            {
+                "name": "Explain: Prologue - Room -1",
+                "hosted_item": "explain-prologue---room--1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Prologue - Room 0"
                 ]
+            },
+            {
+                "name": "Explain: Prologue - Room 0",
+                "hosted_item": "explain-prologue---room-0"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Prologue - Room 0b"
                 ]
+            },
+            {
+                "name": "Explain: Prologue - Room 0b",
+                "hosted_item": "explain-prologue---room-0b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -78,6 +90,10 @@
                 "access_rules": [
                     "^$CanAccess|Prologue - Room 1"
                 ]
+            },
+            {
+                "name": "Explain: Prologue - Room 1",
+                "hosted_item": "explain-prologue---room-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -102,6 +118,10 @@
                 "access_rules": [
                     "^$CanAccess|Prologue - Room 2"
                 ]
+            },
+            {
+                "name": "Explain: Prologue - Room 2",
+                "hosted_item": "explain-prologue---room-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -126,6 +146,10 @@
                 "access_rules": [
                     "^$CanAccess|Prologue - Room 3"
                 ]
+            },
+            {
+                "name": "Explain: Prologue - Room 3",
+                "hosted_item": "explain-prologue---room-3"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",

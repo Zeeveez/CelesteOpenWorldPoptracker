@@ -50,7 +50,15 @@ def add_section_to_location(location, row):
         access_rule = f'$HaveStrawberries,grannys_house_keys,{access_rule}'
     elif row['Chapter'] == '10':
         access_rule = f'$HasFarewellAccess,{access_rule}'
-    location['sections'] = [ { 'access_rules': [ access_rule ] } ]
+    location['sections'] = [ 
+        { 
+            'access_rules': [ access_rule ]
+        },
+        {
+            'name': f'Explain: {row['Name']}',
+            'hosted_item': f'explain-{row['Name'].replace(' ', '-').replace('?', '').lower()}'
+        }
+    ]
 
 def get_sanity_visibility_rules(row):
     if row['Type'] == 'room': return ['roomsanity']

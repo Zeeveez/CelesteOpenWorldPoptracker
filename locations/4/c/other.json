@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge C - Level Clear"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge C - Level Clear",
+                "hosted_item": "explain-golden-ridge-c---level-clear"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/clear_unopened.png",

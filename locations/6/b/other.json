@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection B - Level Clear"
                 ]
+            },
+            {
+                "name": "Explain: Reflection B - Level Clear",
+                "hosted_item": "explain-reflection-b---level-clear"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/clear_unopened.png",

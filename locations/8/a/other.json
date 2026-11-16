@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HaveStrawberries,grannys_house_keys,^$CanAccess|Epilogue - Level Clear"
                 ]
+            },
+            {
+                "name": "Explain: Epilogue - Level Clear",
+                "hosted_item": "explain-epilogue---level-clear"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/clear_unopened.png",

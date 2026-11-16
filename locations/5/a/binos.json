@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-22 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-22 Binoculars",
+                "hosted_item": "explain-mirror-temple-a---room-b-22-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",

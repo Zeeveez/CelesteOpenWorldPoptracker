@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Gem 1"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Gem 1",
+                "hosted_item": "explain-the-summit-a---gem-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/gem_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Gem 2"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Gem 2",
+                "hosted_item": "explain-the-summit-a---gem-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/gem_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Gem 3"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Gem 3",
+                "hosted_item": "explain-the-summit-a---gem-3"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/gem_unopened.png",
@@ -78,6 +90,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Gem 4"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Gem 4",
+                "hosted_item": "explain-the-summit-a---gem-4"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/gem_unopened.png",
@@ -102,6 +118,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Gem 5"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Gem 5",
+                "hosted_item": "explain-the-summit-a---gem-5"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/gem_unopened.png",
@@ -126,6 +146,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - 2500 M Key"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - 2500 M Key",
+                "hosted_item": "explain-the-summit-a---2500-m-key"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",
@@ -150,6 +174,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Gem 6"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Gem 6",
+                "hosted_item": "explain-the-summit-a---gem-6"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/gem_unopened.png",

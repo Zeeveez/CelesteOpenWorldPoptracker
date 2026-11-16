@@ -24,6 +24,7 @@ end
 
 -- Logic
 require("scripts/logic/logic")
+require("scripts/logic/explain")
 
 -- TODO: Re-enable (remember to add settings popup item and default setting in visibility item)
 require("scripts/triggers/triggers")

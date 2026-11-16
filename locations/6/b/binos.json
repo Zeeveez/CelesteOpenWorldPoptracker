@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection B - Room a-02 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Reflection B - Room a-02 Binoculars",
+                "hosted_item": "explain-reflection-b---room-a-02-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection B - Room a-06 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Reflection B - Room a-06 Binoculars",
+                "hosted_item": "explain-reflection-b---room-a-06-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",

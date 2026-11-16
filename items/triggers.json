@@ -8,13 +8,6 @@
         "codes": "trigger_hint_assist"
     },
     {
-        "name": "Explain",
-        "type": "toggle",
-        "img": "images/icons/explain.png",
-        "initial_active_state": false,
-        "codes": "enable_explain"
-    },
-    {
         "name": "Auto-Tabbing",
         "type": "toggle",
         "img": "images/icons/auto-tab.png",
@@ -36,7 +29,7 @@
         "codes": "where_am_i"
     },
     {
-        "name": "Access Trigger (Re-triggers access checks after sync generation of logic",
+        "name": "Access Trigger (Re-triggers access checks after sync generation of logic)",
         "type": "toggle",
         "codes": "access_trigger"
     }

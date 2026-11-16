@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room start"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room start",
+                "hosted_item": "explain-old-site-b---room-start"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room 00"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room 00",
+                "hosted_item": "explain-old-site-b---room-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room 01"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room 01",
+                "hosted_item": "explain-old-site-b---room-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -78,6 +90,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room 01b"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room 01b",
+                "hosted_item": "explain-old-site-b---room-01b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -102,6 +118,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room 02b"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room 02b",
+                "hosted_item": "explain-old-site-b---room-02b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -126,6 +146,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room 02"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room 02",
+                "hosted_item": "explain-old-site-b---room-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -150,6 +174,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room 03"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room 03",
+                "hosted_item": "explain-old-site-b---room-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -174,6 +202,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room 04"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room 04",
+                "hosted_item": "explain-old-site-b---room-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -198,6 +230,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room 05"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room 05",
+                "hosted_item": "explain-old-site-b---room-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -222,6 +258,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room 06"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room 06",
+                "hosted_item": "explain-old-site-b---room-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -246,6 +286,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room 07"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room 07",
+                "hosted_item": "explain-old-site-b---room-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -270,6 +314,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room 08b"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room 08b",
+                "hosted_item": "explain-old-site-b---room-08b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -294,6 +342,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room 08"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room 08",
+                "hosted_item": "explain-old-site-b---room-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -318,6 +370,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room 09"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room 09",
+                "hosted_item": "explain-old-site-b---room-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -342,6 +398,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room 10"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room 10",
+                "hosted_item": "explain-old-site-b---room-10"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -366,6 +426,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room 11"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room 11",
+                "hosted_item": "explain-old-site-b---room-11"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -390,6 +454,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room end"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room end",
+                "hosted_item": "explain-old-site-b---room-end"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",

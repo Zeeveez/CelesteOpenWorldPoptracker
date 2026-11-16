@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Shrine"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Shrine",
+                "hosted_item": "explain-golden-ridge-a---shrine"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Old Trail"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Old Trail",
+                "hosted_item": "explain-golden-ridge-a---old-trail"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Cliff Face"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Cliff Face",
+                "hosted_item": "explain-golden-ridge-a---cliff-face"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",

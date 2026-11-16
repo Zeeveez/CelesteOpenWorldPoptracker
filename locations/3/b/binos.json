@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort B - Room back Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort B - Room back Binoculars",
+                "hosted_item": "explain-celestial-resort-b---room-back-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort B - Room 12 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort B - Room 12 Binoculars",
+                "hosted_item": "explain-celestial-resort-b---room-12-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",

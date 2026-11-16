@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Crossing"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Crossing",
+                "hosted_item": "explain-forsaken-city-a---crossing"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Chasm"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Chasm",
+                "hosted_item": "explain-forsaken-city-a---chasm"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",

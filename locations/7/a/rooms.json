@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room a-00"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room a-00",
+                "hosted_item": "explain-the-summit-a---room-a-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room a-01"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room a-01",
+                "hosted_item": "explain-the-summit-a---room-a-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room a-02"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room a-02",
+                "hosted_item": "explain-the-summit-a---room-a-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -78,6 +90,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room a-02b"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room a-02b",
+                "hosted_item": "explain-the-summit-a---room-a-02b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -102,6 +118,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room a-03"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room a-03",
+                "hosted_item": "explain-the-summit-a---room-a-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -126,6 +146,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room a-04"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room a-04",
+                "hosted_item": "explain-the-summit-a---room-a-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -150,6 +174,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room a-04b"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room a-04b",
+                "hosted_item": "explain-the-summit-a---room-a-04b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -174,6 +202,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room a-05"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room a-05",
+                "hosted_item": "explain-the-summit-a---room-a-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -198,6 +230,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room a-06"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room a-06",
+                "hosted_item": "explain-the-summit-a---room-a-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -222,6 +258,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room b-00"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room b-00",
+                "hosted_item": "explain-the-summit-a---room-b-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -246,6 +286,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room b-01"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room b-01",
+                "hosted_item": "explain-the-summit-a---room-b-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -270,6 +314,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room b-02"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room b-02",
+                "hosted_item": "explain-the-summit-a---room-b-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -294,6 +342,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room b-02b"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room b-02b",
+                "hosted_item": "explain-the-summit-a---room-b-02b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -318,6 +370,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room b-02e"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room b-02e",
+                "hosted_item": "explain-the-summit-a---room-b-02e"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -342,6 +398,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room b-02c"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room b-02c",
+                "hosted_item": "explain-the-summit-a---room-b-02c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -366,6 +426,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room b-02d"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room b-02d",
+                "hosted_item": "explain-the-summit-a---room-b-02d"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -390,6 +454,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room b-03"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room b-03",
+                "hosted_item": "explain-the-summit-a---room-b-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -414,6 +482,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room b-04"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room b-04",
+                "hosted_item": "explain-the-summit-a---room-b-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -438,6 +510,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room b-05"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room b-05",
+                "hosted_item": "explain-the-summit-a---room-b-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -462,6 +538,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room b-06"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room b-06",
+                "hosted_item": "explain-the-summit-a---room-b-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -486,6 +566,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room b-07"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room b-07",
+                "hosted_item": "explain-the-summit-a---room-b-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -510,6 +594,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room b-08"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room b-08",
+                "hosted_item": "explain-the-summit-a---room-b-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -534,6 +622,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room b-09"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room b-09",
+                "hosted_item": "explain-the-summit-a---room-b-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -558,6 +650,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-00"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-00",
+                "hosted_item": "explain-the-summit-a---room-c-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -582,6 +678,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-01"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-01",
+                "hosted_item": "explain-the-summit-a---room-c-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -606,6 +706,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-02"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-02",
+                "hosted_item": "explain-the-summit-a---room-c-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -630,6 +734,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-03"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-03",
+                "hosted_item": "explain-the-summit-a---room-c-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -654,6 +762,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-03b"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-03b",
+                "hosted_item": "explain-the-summit-a---room-c-03b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -678,6 +790,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-04"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-04",
+                "hosted_item": "explain-the-summit-a---room-c-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -702,6 +818,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-05"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-05",
+                "hosted_item": "explain-the-summit-a---room-c-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -726,6 +846,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-06"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-06",
+                "hosted_item": "explain-the-summit-a---room-c-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -750,6 +874,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-06b"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-06b",
+                "hosted_item": "explain-the-summit-a---room-c-06b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -774,6 +902,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-06c"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-06c",
+                "hosted_item": "explain-the-summit-a---room-c-06c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -798,6 +930,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-07"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-07",
+                "hosted_item": "explain-the-summit-a---room-c-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -822,6 +958,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-07b"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-07b",
+                "hosted_item": "explain-the-summit-a---room-c-07b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -846,6 +986,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-08"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-08",
+                "hosted_item": "explain-the-summit-a---room-c-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -870,6 +1014,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-09"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-09",
+                "hosted_item": "explain-the-summit-a---room-c-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -894,6 +1042,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-00"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-00",
+                "hosted_item": "explain-the-summit-a---room-d-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -918,6 +1070,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-01"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-01",
+                "hosted_item": "explain-the-summit-a---room-d-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -942,6 +1098,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-01b"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-01b",
+                "hosted_item": "explain-the-summit-a---room-d-01b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -966,6 +1126,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-01c"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-01c",
+                "hosted_item": "explain-the-summit-a---room-d-01c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -990,6 +1154,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-01d"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-01d",
+                "hosted_item": "explain-the-summit-a---room-d-01d"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1014,6 +1182,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-02"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-02",
+                "hosted_item": "explain-the-summit-a---room-d-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1038,6 +1210,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-03"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-03",
+                "hosted_item": "explain-the-summit-a---room-d-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1062,6 +1238,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-03b"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-03b",
+                "hosted_item": "explain-the-summit-a---room-d-03b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1086,6 +1266,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-04"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-04",
+                "hosted_item": "explain-the-summit-a---room-d-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1110,6 +1294,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-05"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-05",
+                "hosted_item": "explain-the-summit-a---room-d-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1134,6 +1322,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-05b"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-05b",
+                "hosted_item": "explain-the-summit-a---room-d-05b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1158,6 +1350,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-06"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-06",
+                "hosted_item": "explain-the-summit-a---room-d-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1182,6 +1378,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-07"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-07",
+                "hosted_item": "explain-the-summit-a---room-d-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1206,6 +1406,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-08"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-08",
+                "hosted_item": "explain-the-summit-a---room-d-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1230,6 +1434,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-09"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-09",
+                "hosted_item": "explain-the-summit-a---room-d-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1254,6 +1462,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-10"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-10",
+                "hosted_item": "explain-the-summit-a---room-d-10"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1278,6 +1490,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-10b"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-10b",
+                "hosted_item": "explain-the-summit-a---room-d-10b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1302,6 +1518,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room d-11"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room d-11",
+                "hosted_item": "explain-the-summit-a---room-d-11"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1326,6 +1546,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-00b"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-00b",
+                "hosted_item": "explain-the-summit-a---room-e-00b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1350,6 +1574,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-00"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-00",
+                "hosted_item": "explain-the-summit-a---room-e-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1374,6 +1602,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-01"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-01",
+                "hosted_item": "explain-the-summit-a---room-e-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1398,6 +1630,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-01b"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-01b",
+                "hosted_item": "explain-the-summit-a---room-e-01b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1422,6 +1658,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-01c"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-01c",
+                "hosted_item": "explain-the-summit-a---room-e-01c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1446,6 +1686,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-02"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-02",
+                "hosted_item": "explain-the-summit-a---room-e-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1470,6 +1714,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-03"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-03",
+                "hosted_item": "explain-the-summit-a---room-e-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1494,6 +1742,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-04"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-04",
+                "hosted_item": "explain-the-summit-a---room-e-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1518,6 +1770,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-05"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-05",
+                "hosted_item": "explain-the-summit-a---room-e-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1542,6 +1798,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-06"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-06",
+                "hosted_item": "explain-the-summit-a---room-e-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1566,6 +1826,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-07"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-07",
+                "hosted_item": "explain-the-summit-a---room-e-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1590,6 +1854,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-08"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-08",
+                "hosted_item": "explain-the-summit-a---room-e-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1614,6 +1882,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-09"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-09",
+                "hosted_item": "explain-the-summit-a---room-e-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1638,6 +1910,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-11"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-11",
+                "hosted_item": "explain-the-summit-a---room-e-11"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1662,6 +1938,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-12"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-12",
+                "hosted_item": "explain-the-summit-a---room-e-12"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1686,6 +1966,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-10"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-10",
+                "hosted_item": "explain-the-summit-a---room-e-10"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1710,6 +1994,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-10b"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-10b",
+                "hosted_item": "explain-the-summit-a---room-e-10b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1734,6 +2022,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room e-13"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room e-13",
+                "hosted_item": "explain-the-summit-a---room-e-13"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1758,6 +2050,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room f-00"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room f-00",
+                "hosted_item": "explain-the-summit-a---room-f-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1782,6 +2078,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room f-01"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room f-01",
+                "hosted_item": "explain-the-summit-a---room-f-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1806,6 +2106,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room f-02"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room f-02",
+                "hosted_item": "explain-the-summit-a---room-f-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1830,6 +2134,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room f-02b"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room f-02b",
+                "hosted_item": "explain-the-summit-a---room-f-02b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1854,6 +2162,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room f-04"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room f-04",
+                "hosted_item": "explain-the-summit-a---room-f-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1878,6 +2190,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room f-03"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room f-03",
+                "hosted_item": "explain-the-summit-a---room-f-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1902,6 +2218,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room f-05"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room f-05",
+                "hosted_item": "explain-the-summit-a---room-f-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1926,6 +2246,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room f-06"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room f-06",
+                "hosted_item": "explain-the-summit-a---room-f-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1950,6 +2274,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room f-07"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room f-07",
+                "hosted_item": "explain-the-summit-a---room-f-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1974,6 +2302,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room f-08"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room f-08",
+                "hosted_item": "explain-the-summit-a---room-f-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1998,6 +2330,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room f-08b"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room f-08b",
+                "hosted_item": "explain-the-summit-a---room-f-08b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2022,6 +2358,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room f-08d"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room f-08d",
+                "hosted_item": "explain-the-summit-a---room-f-08d"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2046,6 +2386,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room f-08c"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room f-08c",
+                "hosted_item": "explain-the-summit-a---room-f-08c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2070,6 +2414,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room f-09"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room f-09",
+                "hosted_item": "explain-the-summit-a---room-f-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2094,6 +2442,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room f-10"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room f-10",
+                "hosted_item": "explain-the-summit-a---room-f-10"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2118,6 +2470,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room f-10b"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room f-10b",
+                "hosted_item": "explain-the-summit-a---room-f-10b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2142,6 +2498,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room f-11"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room f-11",
+                "hosted_item": "explain-the-summit-a---room-f-11"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2166,6 +2526,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room g-00"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room g-00",
+                "hosted_item": "explain-the-summit-a---room-g-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2190,6 +2554,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room g-00b"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room g-00b",
+                "hosted_item": "explain-the-summit-a---room-g-00b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2214,6 +2582,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room g-01"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room g-01",
+                "hosted_item": "explain-the-summit-a---room-g-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2238,6 +2610,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room g-02"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room g-02",
+                "hosted_item": "explain-the-summit-a---room-g-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2262,6 +2638,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room g-03"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room g-03",
+                "hosted_item": "explain-the-summit-a---room-g-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",

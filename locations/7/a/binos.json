@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room b-01 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room b-01 Binoculars",
+                "hosted_item": "explain-the-summit-a---room-b-01-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room b-02 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room b-02 Binoculars",
+                "hosted_item": "explain-the-summit-a---room-b-02-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room b-02b Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room b-02b Binoculars",
+                "hosted_item": "explain-the-summit-a---room-b-02b-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -78,6 +90,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-03b Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-03b Binoculars",
+                "hosted_item": "explain-the-summit-a---room-c-03b-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -102,6 +118,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-05 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-05 Binoculars",
+                "hosted_item": "explain-the-summit-a---room-c-05-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -126,6 +146,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-06c Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-06c Binoculars",
+                "hosted_item": "explain-the-summit-a---room-c-06c-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -150,6 +174,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room c-07b Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room c-07b Binoculars",
+                "hosted_item": "explain-the-summit-a---room-c-07b-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -174,6 +202,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Room g-03 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Room g-03 Binoculars",
+                "hosted_item": "explain-the-summit-a---room-g-03-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",

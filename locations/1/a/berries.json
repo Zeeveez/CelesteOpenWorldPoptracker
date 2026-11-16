@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Golden Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Golden Strawberry",
+                "hosted_item": "explain-forsaken-city-a---golden-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/golden_unopened.png",
@@ -29,6 +33,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 2 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 2 Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-2-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -52,6 +60,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 3 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 3 Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-3-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -75,6 +87,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 3b Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 3b Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-3b-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/winged_berry_unopened.png",
@@ -98,6 +114,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 5 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 5 Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-5-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -121,6 +141,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 5z Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 5z Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-5z-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -144,6 +168,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 5a Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 5a Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-5a-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -167,6 +195,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 6 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 6 Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-6-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -190,6 +222,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 7zb Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 7zb Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-7zb-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -213,6 +249,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room s1 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room s1 Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-s1-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -236,6 +276,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 7z Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 7z Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-7z-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -259,6 +303,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 8zb Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 8zb Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-8zb-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -282,6 +330,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 7a Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 7a Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-7a-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -305,6 +357,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 9z Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 9z Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-9z-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -328,6 +384,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 8b Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 8b Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-8b-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -351,6 +411,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 9 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 9 Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-9-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -374,6 +438,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Winged Golden Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Winged Golden Strawberry",
+                "hosted_item": "explain-forsaken-city-a---winged-golden-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/winged_golden_unopened.png",
@@ -397,6 +465,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 9b Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 9b Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-9b-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -420,6 +492,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 9c Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 9c Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-9c-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -443,6 +519,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 10zb Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 10zb Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-10zb-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -466,6 +546,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 11 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 11 Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-11-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -489,6 +573,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 12z Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 12z Strawberry",
+                "hosted_item": "explain-forsaken-city-a---room-12z-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",

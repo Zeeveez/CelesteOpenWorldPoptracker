@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room intro-00-past"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room intro-00-past",
+                "hosted_item": "explain-farewell---room-intro-00-past"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -34,6 +38,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room intro-01-future"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room intro-01-future",
+                "hosted_item": "explain-farewell---room-intro-01-future"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -62,6 +70,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room intro-02-launch"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room intro-02-launch",
+                "hosted_item": "explain-farewell---room-intro-02-launch"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -90,6 +102,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room intro-03-space"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room intro-03-space",
+                "hosted_item": "explain-farewell---room-intro-03-space"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -118,6 +134,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room a-00"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room a-00",
+                "hosted_item": "explain-farewell---room-a-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -146,6 +166,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room a-01"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room a-01",
+                "hosted_item": "explain-farewell---room-a-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -174,6 +198,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room a-02"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room a-02",
+                "hosted_item": "explain-farewell---room-a-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -202,6 +230,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room a-03"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room a-03",
+                "hosted_item": "explain-farewell---room-a-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -230,6 +262,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room a-04"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room a-04",
+                "hosted_item": "explain-farewell---room-a-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -258,6 +294,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room a-05"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room a-05",
+                "hosted_item": "explain-farewell---room-a-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -286,6 +326,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room b-00"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room b-00",
+                "hosted_item": "explain-farewell---room-b-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -314,6 +358,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room b-01"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room b-01",
+                "hosted_item": "explain-farewell---room-b-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -342,6 +390,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room b-02"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room b-02",
+                "hosted_item": "explain-farewell---room-b-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -370,6 +422,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room b-03"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room b-03",
+                "hosted_item": "explain-farewell---room-b-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -398,6 +454,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room b-04"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room b-04",
+                "hosted_item": "explain-farewell---room-b-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -426,6 +486,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room b-05"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room b-05",
+                "hosted_item": "explain-farewell---room-b-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -454,6 +518,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room b-06"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room b-06",
+                "hosted_item": "explain-farewell---room-b-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -482,6 +550,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room b-07"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room b-07",
+                "hosted_item": "explain-farewell---room-b-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -510,6 +582,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room c-00"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room c-00",
+                "hosted_item": "explain-farewell---room-c-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -538,6 +614,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room c-alt-00"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room c-alt-00",
+                "hosted_item": "explain-farewell---room-c-alt-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -566,6 +646,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room c-alt-01"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room c-alt-01",
+                "hosted_item": "explain-farewell---room-c-alt-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -594,6 +678,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room c-00b"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room c-00b",
+                "hosted_item": "explain-farewell---room-c-00b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -622,6 +710,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room c-01"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room c-01",
+                "hosted_item": "explain-farewell---room-c-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -650,6 +742,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room c-02"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room c-02",
+                "hosted_item": "explain-farewell---room-c-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -678,6 +774,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room c-03"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room c-03",
+                "hosted_item": "explain-farewell---room-c-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -706,6 +806,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room d-00"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room d-00",
+                "hosted_item": "explain-farewell---room-d-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -734,6 +838,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room d-01"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room d-01",
+                "hosted_item": "explain-farewell---room-d-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -762,6 +870,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room d-02"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room d-02",
+                "hosted_item": "explain-farewell---room-d-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -790,6 +902,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room d-03"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room d-03",
+                "hosted_item": "explain-farewell---room-d-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -818,6 +934,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room d-04"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room d-04",
+                "hosted_item": "explain-farewell---room-d-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -846,6 +966,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room d-05"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room d-05",
+                "hosted_item": "explain-farewell---room-d-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -874,6 +998,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-00y"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-00y",
+                "hosted_item": "explain-farewell---room-e-00y"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -902,6 +1030,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-00yb"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-00yb",
+                "hosted_item": "explain-farewell---room-e-00yb"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -930,6 +1062,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-00z"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-00z",
+                "hosted_item": "explain-farewell---room-e-00z"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -958,6 +1094,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-00"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-00",
+                "hosted_item": "explain-farewell---room-e-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -986,6 +1126,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-00b"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-00b",
+                "hosted_item": "explain-farewell---room-e-00b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1014,6 +1158,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-01"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-01",
+                "hosted_item": "explain-farewell---room-e-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1042,6 +1190,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-02"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-02",
+                "hosted_item": "explain-farewell---room-e-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1070,6 +1222,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-03"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-03",
+                "hosted_item": "explain-farewell---room-e-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1098,6 +1254,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-04"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-04",
+                "hosted_item": "explain-farewell---room-e-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1126,6 +1286,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-05"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-05",
+                "hosted_item": "explain-farewell---room-e-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1154,6 +1318,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-05b"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-05b",
+                "hosted_item": "explain-farewell---room-e-05b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1182,6 +1350,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-05c"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-05c",
+                "hosted_item": "explain-farewell---room-e-05c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1210,6 +1382,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-06"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-06",
+                "hosted_item": "explain-farewell---room-e-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1238,6 +1414,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-07"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-07",
+                "hosted_item": "explain-farewell---room-e-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1266,6 +1446,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-08"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-08",
+                "hosted_item": "explain-farewell---room-e-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1294,6 +1478,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room f-door"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room f-door",
+                "hosted_item": "explain-farewell---room-f-door"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1320,6 +1508,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room f-00"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room f-00",
+                "hosted_item": "explain-farewell---room-f-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1346,6 +1538,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room f-01"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room f-01",
+                "hosted_item": "explain-farewell---room-f-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1372,6 +1568,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room f-02"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room f-02",
+                "hosted_item": "explain-farewell---room-f-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1398,6 +1598,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room f-03"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room f-03",
+                "hosted_item": "explain-farewell---room-f-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1424,6 +1628,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room f-04"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room f-04",
+                "hosted_item": "explain-farewell---room-f-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1450,6 +1658,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room f-05"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room f-05",
+                "hosted_item": "explain-farewell---room-f-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1476,6 +1688,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room f-06"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room f-06",
+                "hosted_item": "explain-farewell---room-f-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1502,6 +1718,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room f-07"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room f-07",
+                "hosted_item": "explain-farewell---room-f-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1528,6 +1748,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room f-08"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room f-08",
+                "hosted_item": "explain-farewell---room-f-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1554,6 +1778,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room f-09"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room f-09",
+                "hosted_item": "explain-farewell---room-f-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1580,6 +1808,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room g-00"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room g-00",
+                "hosted_item": "explain-farewell---room-g-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1606,6 +1838,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room g-01"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room g-01",
+                "hosted_item": "explain-farewell---room-g-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1632,6 +1868,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room g-03"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room g-03",
+                "hosted_item": "explain-farewell---room-g-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1658,6 +1898,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room g-02"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room g-02",
+                "hosted_item": "explain-farewell---room-g-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1684,6 +1928,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room g-04"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room g-04",
+                "hosted_item": "explain-farewell---room-g-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1710,6 +1958,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room g-05"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room g-05",
+                "hosted_item": "explain-farewell---room-g-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1736,6 +1988,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room g-06"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room g-06",
+                "hosted_item": "explain-farewell---room-g-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1762,6 +2018,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-00b"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-00b",
+                "hosted_item": "explain-farewell---room-h-00b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1788,6 +2048,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-00"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-00",
+                "hosted_item": "explain-farewell---room-h-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1814,6 +2078,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-01"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-01",
+                "hosted_item": "explain-farewell---room-h-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1840,6 +2108,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-02"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-02",
+                "hosted_item": "explain-farewell---room-h-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1866,6 +2138,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-03"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-03",
+                "hosted_item": "explain-farewell---room-h-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1892,6 +2168,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-03b"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-03b",
+                "hosted_item": "explain-farewell---room-h-03b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1918,6 +2198,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-04"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-04",
+                "hosted_item": "explain-farewell---room-h-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1944,6 +2228,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-04b"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-04b",
+                "hosted_item": "explain-farewell---room-h-04b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1970,6 +2258,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-05"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-05",
+                "hosted_item": "explain-farewell---room-h-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1996,6 +2288,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-06"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-06",
+                "hosted_item": "explain-farewell---room-h-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2022,6 +2318,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-06b"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-06b",
+                "hosted_item": "explain-farewell---room-h-06b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2048,6 +2348,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-07"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-07",
+                "hosted_item": "explain-farewell---room-h-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2074,6 +2378,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-08"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-08",
+                "hosted_item": "explain-farewell---room-h-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2100,6 +2408,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-09"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-09",
+                "hosted_item": "explain-farewell---room-h-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2126,6 +2438,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-10"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-10",
+                "hosted_item": "explain-farewell---room-h-10"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2152,6 +2468,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room i-00"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room i-00",
+                "hosted_item": "explain-farewell---room-i-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2178,6 +2498,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room i-00b"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room i-00b",
+                "hosted_item": "explain-farewell---room-i-00b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2204,6 +2528,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room i-01"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room i-01",
+                "hosted_item": "explain-farewell---room-i-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2230,6 +2558,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room i-02"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room i-02",
+                "hosted_item": "explain-farewell---room-i-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2256,6 +2588,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room i-03"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room i-03",
+                "hosted_item": "explain-farewell---room-i-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2282,6 +2618,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room i-04"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room i-04",
+                "hosted_item": "explain-farewell---room-i-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2308,6 +2648,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room i-05"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room i-05",
+                "hosted_item": "explain-farewell---room-i-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2334,6 +2678,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-00"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-00",
+                "hosted_item": "explain-farewell---room-j-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2360,6 +2708,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-00b"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-00b",
+                "hosted_item": "explain-farewell---room-j-00b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2386,6 +2738,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-01"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-01",
+                "hosted_item": "explain-farewell---room-j-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2412,6 +2768,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-02"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-02",
+                "hosted_item": "explain-farewell---room-j-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2438,6 +2798,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-03"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-03",
+                "hosted_item": "explain-farewell---room-j-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2464,6 +2828,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-04"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-04",
+                "hosted_item": "explain-farewell---room-j-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2490,6 +2858,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-05"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-05",
+                "hosted_item": "explain-farewell---room-j-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2516,6 +2888,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-06"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-06",
+                "hosted_item": "explain-farewell---room-j-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2542,6 +2918,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-07"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-07",
+                "hosted_item": "explain-farewell---room-j-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2568,6 +2948,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-08"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-08",
+                "hosted_item": "explain-farewell---room-j-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2594,6 +2978,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-09"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-09",
+                "hosted_item": "explain-farewell---room-j-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2620,6 +3008,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-10"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-10",
+                "hosted_item": "explain-farewell---room-j-10"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2646,6 +3038,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-11"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-11",
+                "hosted_item": "explain-farewell---room-j-11"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2672,6 +3068,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-12"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-12",
+                "hosted_item": "explain-farewell---room-j-12"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2698,6 +3098,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-13"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-13",
+                "hosted_item": "explain-farewell---room-j-13"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2724,6 +3128,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-14"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-14",
+                "hosted_item": "explain-farewell---room-j-14"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2750,6 +3158,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-14b"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-14b",
+                "hosted_item": "explain-farewell---room-j-14b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2776,6 +3188,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-15"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-15",
+                "hosted_item": "explain-farewell---room-j-15"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2802,6 +3218,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-16"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-16",
+                "hosted_item": "explain-farewell---room-j-16"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2828,6 +3248,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-17"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-17",
+                "hosted_item": "explain-farewell---room-j-17"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2854,6 +3278,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-18"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-18",
+                "hosted_item": "explain-farewell---room-j-18"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2880,6 +3308,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-19"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-19",
+                "hosted_item": "explain-farewell---room-j-19"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -2906,6 +3338,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room end-golden"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room end-golden",
+                "hosted_item": "explain-farewell---room-end-golden"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",

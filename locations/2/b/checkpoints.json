@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Combination Lock"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Combination Lock",
+                "hosted_item": "explain-old-site-b---combination-lock"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Dream Altar"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Dream Altar",
+                "hosted_item": "explain-old-site-b---dream-altar"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",

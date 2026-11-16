@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Prologue - Level Clear"
                 ]
+            },
+            {
+                "name": "Explain: Prologue - Level Clear",
+                "hosted_item": "explain-prologue---level-clear"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/clear_unopened.png",
@@ -29,6 +33,10 @@
                 "access_rules": [
                     "^$CanAccess|Prologue - Car"
                 ]
+            },
+            {
+                "name": "Explain: Prologue - Car",
+                "hosted_item": "explain-prologue---car"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/car_unopened.png",

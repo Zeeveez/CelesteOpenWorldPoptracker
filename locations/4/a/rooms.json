@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-00"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-00",
+                "hosted_item": "explain-golden-ridge-a---room-a-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-01"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-01",
+                "hosted_item": "explain-golden-ridge-a---room-a-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-01x"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-01x",
+                "hosted_item": "explain-golden-ridge-a---room-a-01x"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -78,6 +90,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-02"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-02",
+                "hosted_item": "explain-golden-ridge-a---room-a-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -102,6 +118,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-03"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-03",
+                "hosted_item": "explain-golden-ridge-a---room-a-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -126,6 +146,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-04"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-04",
+                "hosted_item": "explain-golden-ridge-a---room-a-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -150,6 +174,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-05"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-05",
+                "hosted_item": "explain-golden-ridge-a---room-a-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -174,6 +202,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-06"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-06",
+                "hosted_item": "explain-golden-ridge-a---room-a-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -198,6 +230,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-07"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-07",
+                "hosted_item": "explain-golden-ridge-a---room-a-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -222,6 +258,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-08"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-08",
+                "hosted_item": "explain-golden-ridge-a---room-a-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -246,6 +286,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-10"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-10",
+                "hosted_item": "explain-golden-ridge-a---room-a-10"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -270,6 +314,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-11"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-11",
+                "hosted_item": "explain-golden-ridge-a---room-a-11"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -294,6 +342,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-09"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-09",
+                "hosted_item": "explain-golden-ridge-a---room-a-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -318,6 +370,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-00"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-00",
+                "hosted_item": "explain-golden-ridge-a---room-b-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -342,6 +398,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-01"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-01",
+                "hosted_item": "explain-golden-ridge-a---room-b-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -366,6 +426,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-04"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-04",
+                "hosted_item": "explain-golden-ridge-a---room-b-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -390,6 +454,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-06"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-06",
+                "hosted_item": "explain-golden-ridge-a---room-b-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -414,6 +482,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-07"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-07",
+                "hosted_item": "explain-golden-ridge-a---room-b-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -438,6 +510,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-03"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-03",
+                "hosted_item": "explain-golden-ridge-a---room-b-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -462,6 +538,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-02"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-02",
+                "hosted_item": "explain-golden-ridge-a---room-b-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -486,6 +566,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-sec"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-sec",
+                "hosted_item": "explain-golden-ridge-a---room-b-sec"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -510,6 +594,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-secb"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-secb",
+                "hosted_item": "explain-golden-ridge-a---room-b-secb"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -534,6 +622,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-05"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-05",
+                "hosted_item": "explain-golden-ridge-a---room-b-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -558,6 +650,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-08b"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-08b",
+                "hosted_item": "explain-golden-ridge-a---room-b-08b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -582,6 +678,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-08"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-08",
+                "hosted_item": "explain-golden-ridge-a---room-b-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -606,6 +706,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-00"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-00",
+                "hosted_item": "explain-golden-ridge-a---room-c-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -630,6 +734,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-01"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-01",
+                "hosted_item": "explain-golden-ridge-a---room-c-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -654,6 +762,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-02"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-02",
+                "hosted_item": "explain-golden-ridge-a---room-c-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -678,6 +790,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-04"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-04",
+                "hosted_item": "explain-golden-ridge-a---room-c-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -702,6 +818,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-05"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-05",
+                "hosted_item": "explain-golden-ridge-a---room-c-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -726,6 +846,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-06"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-06",
+                "hosted_item": "explain-golden-ridge-a---room-c-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -750,6 +874,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-06b"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-06b",
+                "hosted_item": "explain-golden-ridge-a---room-c-06b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -774,6 +902,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-09"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-09",
+                "hosted_item": "explain-golden-ridge-a---room-c-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -798,6 +930,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-07"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-07",
+                "hosted_item": "explain-golden-ridge-a---room-c-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -822,6 +958,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-08"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-08",
+                "hosted_item": "explain-golden-ridge-a---room-c-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -846,6 +986,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-10"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-10",
+                "hosted_item": "explain-golden-ridge-a---room-c-10"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -870,6 +1014,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room d-00"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room d-00",
+                "hosted_item": "explain-golden-ridge-a---room-d-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -894,6 +1042,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room d-00b"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room d-00b",
+                "hosted_item": "explain-golden-ridge-a---room-d-00b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -918,6 +1070,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room d-01"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room d-01",
+                "hosted_item": "explain-golden-ridge-a---room-d-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -942,6 +1098,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room d-02"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room d-02",
+                "hosted_item": "explain-golden-ridge-a---room-d-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -966,6 +1126,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room d-03"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room d-03",
+                "hosted_item": "explain-golden-ridge-a---room-d-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -990,6 +1154,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room d-04"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room d-04",
+                "hosted_item": "explain-golden-ridge-a---room-d-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1014,6 +1182,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room d-05"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room d-05",
+                "hosted_item": "explain-golden-ridge-a---room-d-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1038,6 +1210,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room d-06"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room d-06",
+                "hosted_item": "explain-golden-ridge-a---room-d-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1062,6 +1238,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room d-07"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room d-07",
+                "hosted_item": "explain-golden-ridge-a---room-d-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1086,6 +1266,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room d-08"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room d-08",
+                "hosted_item": "explain-golden-ridge-a---room-d-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1110,6 +1294,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room d-09"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room d-09",
+                "hosted_item": "explain-golden-ridge-a---room-d-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1134,6 +1322,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room d-10"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room d-10",
+                "hosted_item": "explain-golden-ridge-a---room-d-10"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",

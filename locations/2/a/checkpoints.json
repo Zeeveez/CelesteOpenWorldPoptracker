@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Intervention"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Intervention",
+                "hosted_item": "explain-old-site-a---intervention"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Awake"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Awake",
+                "hosted_item": "explain-old-site-a---awake"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",

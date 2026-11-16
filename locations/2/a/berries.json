@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Golden Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Golden Strawberry",
+                "hosted_item": "explain-old-site-a---golden-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/golden_unopened.png",
@@ -29,6 +33,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room 1 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room 1 Strawberry",
+                "hosted_item": "explain-old-site-a---room-1-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -52,6 +60,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room d0 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room d0 Strawberry",
+                "hosted_item": "explain-old-site-a---room-d0-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -75,6 +87,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room d3 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room d3 Strawberry",
+                "hosted_item": "explain-old-site-a---room-d3-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -98,6 +114,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room d2 Strawberry 1"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room d2 Strawberry 1",
+                "hosted_item": "explain-old-site-a---room-d2-strawberry-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -121,6 +141,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room d2 Strawberry 2"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room d2 Strawberry 2",
+                "hosted_item": "explain-old-site-a---room-d2-strawberry-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -144,6 +168,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room d1 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room d1 Strawberry",
+                "hosted_item": "explain-old-site-a---room-d1-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/seeded_berry_unopened.png",
@@ -167,6 +195,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room d6 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room d6 Strawberry",
+                "hosted_item": "explain-old-site-a---room-d6-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -190,6 +222,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room d4 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room d4 Strawberry",
+                "hosted_item": "explain-old-site-a---room-d4-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -213,6 +249,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room d5 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room d5 Strawberry",
+                "hosted_item": "explain-old-site-a---room-d5-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -236,6 +276,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room 4 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room 4 Strawberry",
+                "hosted_item": "explain-old-site-a---room-4-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -259,6 +303,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room 5 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room 5 Strawberry",
+                "hosted_item": "explain-old-site-a---room-5-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -282,6 +330,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room 8 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room 8 Strawberry",
+                "hosted_item": "explain-old-site-a---room-8-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -305,6 +357,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room 9 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room 9 Strawberry",
+                "hosted_item": "explain-old-site-a---room-9-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -328,6 +384,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room 9b Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room 9b Strawberry",
+                "hosted_item": "explain-old-site-a---room-9b-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -351,6 +411,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room 10 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room 10 Strawberry",
+                "hosted_item": "explain-old-site-a---room-10-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -374,6 +438,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room 12c Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room 12c Strawberry",
+                "hosted_item": "explain-old-site-a---room-12c-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -397,6 +465,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room 12d Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room 12d Strawberry",
+                "hosted_item": "explain-old-site-a---room-12d-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -420,6 +492,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room end_3c Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room end_3c Strawberry",
+                "hosted_item": "explain-old-site-a---room-end_3c-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/winged_berry_unopened.png",

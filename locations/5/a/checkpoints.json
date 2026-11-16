@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Depths"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Depths",
+                "hosted_item": "explain-mirror-temple-a---depths"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Unravelling"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Unravelling",
+                "hosted_item": "explain-mirror-temple-a---unravelling"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Search"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Search",
+                "hosted_item": "explain-mirror-temple-a---search"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -78,6 +90,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Rescue"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Rescue",
+                "hosted_item": "explain-mirror-temple-a---rescue"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",

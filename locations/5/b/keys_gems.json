@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple B - Central Chamber Key 1"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple B - Central Chamber Key 1",
+                "hosted_item": "explain-mirror-temple-b---central-chamber-key-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple B - Central Chamber Key 2"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple B - Central Chamber Key 2",
+                "hosted_item": "explain-mirror-temple-b---central-chamber-key-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",

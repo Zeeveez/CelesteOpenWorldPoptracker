@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Golden Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Golden Strawberry",
+                "hosted_item": "explain-golden-ridge-a---golden-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/golden_unopened.png",
@@ -29,6 +33,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-01x Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-01x Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-a-01x-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -52,6 +60,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-02 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-02 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-a-02-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -75,6 +87,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-03 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-03 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-a-03-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -98,6 +114,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-04 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-04 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-a-04-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -121,6 +141,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-06 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-06 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-a-06-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -144,6 +168,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-07 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-07 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-a-07-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -167,6 +195,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-10 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-10 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-a-10-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/seeded_berry_unopened.png",
@@ -190,6 +222,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room a-09 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room a-09 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-a-09-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -213,6 +249,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-01 Strawberry 1"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-01 Strawberry 1",
+                "hosted_item": "explain-golden-ridge-a---room-b-01-strawberry-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -236,6 +276,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-01 Strawberry 2"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-01 Strawberry 2",
+                "hosted_item": "explain-golden-ridge-a---room-b-01-strawberry-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -259,6 +303,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-04 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-04 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-b-04-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -282,6 +330,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-07 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-07 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-b-07-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -305,6 +357,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-03 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-03 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-b-03-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -328,6 +384,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-02 Strawberry 1"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-02 Strawberry 1",
+                "hosted_item": "explain-golden-ridge-a---room-b-02-strawberry-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -351,6 +411,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-02 Strawberry 2"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-02 Strawberry 2",
+                "hosted_item": "explain-golden-ridge-a---room-b-02-strawberry-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -374,6 +438,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-secb Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-secb Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-b-secb-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -397,6 +465,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room b-08 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room b-08 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-b-08-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -420,6 +492,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-00 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-00 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-c-00-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -443,6 +519,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-01 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-01 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-c-01-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/winged_berry_unopened.png",
@@ -466,6 +546,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-05 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-05 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-c-05-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -489,6 +573,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-06 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-06 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-c-06-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -512,6 +600,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-06b Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-06b Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-c-06b-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -535,6 +627,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-08 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-08 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-c-08-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -558,6 +654,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room c-10 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room c-10 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-c-10-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -581,6 +681,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room d-00b Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room d-00b Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-d-00b-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -604,6 +708,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room d-01 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room d-01 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-d-01-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -627,6 +735,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room d-04 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room d-04 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-d-04-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -650,6 +762,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room d-07 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room d-07 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-d-07-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -673,6 +789,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Room d-09 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Room d-09 Strawberry",
+                "hosted_item": "explain-golden-ridge-a---room-d-09-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",

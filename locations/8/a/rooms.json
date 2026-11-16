@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HaveStrawberries,grannys_house_keys,^$CanAccess|Epilogue - Room outside"
                 ]
+            },
+            {
+                "name": "Explain: Epilogue - Room outside",
+                "hosted_item": "explain-epilogue---room-outside"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "$HaveStrawberries,grannys_house_keys,^$CanAccess|Epilogue - Room bridge"
                 ]
+            },
+            {
+                "name": "Explain: Epilogue - Room bridge",
+                "hosted_item": "explain-epilogue---room-bridge"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "$HaveStrawberries,grannys_house_keys,^$CanAccess|Epilogue - Room secret"
                 ]
+            },
+            {
+                "name": "Explain: Epilogue - Room secret",
+                "hosted_item": "explain-epilogue---room-secret"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",

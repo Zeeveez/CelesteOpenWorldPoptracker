@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site C - Golden Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Old Site C - Golden Strawberry",
+                "hosted_item": "explain-old-site-c---golden-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/golden_unopened.png",

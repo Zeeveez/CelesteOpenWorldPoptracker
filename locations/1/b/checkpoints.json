@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City B - Contraption"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City B - Contraption",
+                "hosted_item": "explain-forsaken-city-b---contraption"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City B - Scrap Pit"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City B - Scrap Pit",
+                "hosted_item": "explain-forsaken-city-b---scrap-pit"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",

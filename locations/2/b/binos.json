@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room 10 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room 10 Binoculars",
+                "hosted_item": "explain-old-site-b---room-10-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Room 11 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Room 11 Binoculars",
+                "hosted_item": "explain-old-site-b---room-11-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",

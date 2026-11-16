@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 00"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 00",
+                "hosted_item": "explain-reflection-a---room-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 01"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 01",
+                "hosted_item": "explain-reflection-a---room-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 02"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 02",
+                "hosted_item": "explain-reflection-a---room-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -78,6 +90,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 03"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 03",
+                "hosted_item": "explain-reflection-a---room-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -102,6 +118,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 02b"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 02b",
+                "hosted_item": "explain-reflection-a---room-02b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -126,6 +146,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 04"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 04",
+                "hosted_item": "explain-reflection-a---room-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -150,6 +174,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 04b"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 04b",
+                "hosted_item": "explain-reflection-a---room-04b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -174,6 +202,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 04c"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 04c",
+                "hosted_item": "explain-reflection-a---room-04c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -198,6 +230,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 04d"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 04d",
+                "hosted_item": "explain-reflection-a---room-04d"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -222,6 +258,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 04e"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 04e",
+                "hosted_item": "explain-reflection-a---room-04e"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -246,6 +286,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 05"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 05",
+                "hosted_item": "explain-reflection-a---room-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -270,6 +314,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 06"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 06",
+                "hosted_item": "explain-reflection-a---room-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -294,6 +342,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 07"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 07",
+                "hosted_item": "explain-reflection-a---room-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -318,6 +370,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 08a"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 08a",
+                "hosted_item": "explain-reflection-a---room-08a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -342,6 +398,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 08b"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 08b",
+                "hosted_item": "explain-reflection-a---room-08b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -366,6 +426,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 09"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 09",
+                "hosted_item": "explain-reflection-a---room-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -390,6 +454,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 10a"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 10a",
+                "hosted_item": "explain-reflection-a---room-10a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -414,6 +482,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 10b"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 10b",
+                "hosted_item": "explain-reflection-a---room-10b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -438,6 +510,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 11"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 11",
+                "hosted_item": "explain-reflection-a---room-11"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -462,6 +538,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 12a"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 12a",
+                "hosted_item": "explain-reflection-a---room-12a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -486,6 +566,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 12b"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 12b",
+                "hosted_item": "explain-reflection-a---room-12b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -510,6 +594,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 13"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 13",
+                "hosted_item": "explain-reflection-a---room-13"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -534,6 +622,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 14a"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 14a",
+                "hosted_item": "explain-reflection-a---room-14a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -558,6 +650,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 14b"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 14b",
+                "hosted_item": "explain-reflection-a---room-14b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -582,6 +678,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 15"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 15",
+                "hosted_item": "explain-reflection-a---room-15"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -606,6 +706,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 16a"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 16a",
+                "hosted_item": "explain-reflection-a---room-16a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -630,6 +734,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 16b"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 16b",
+                "hosted_item": "explain-reflection-a---room-16b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -654,6 +762,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 17"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 17",
+                "hosted_item": "explain-reflection-a---room-17"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -678,6 +790,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 18a"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 18a",
+                "hosted_item": "explain-reflection-a---room-18a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -702,6 +818,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 18b"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 18b",
+                "hosted_item": "explain-reflection-a---room-18b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -726,6 +846,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 19"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 19",
+                "hosted_item": "explain-reflection-a---room-19"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -750,6 +874,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 20"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 20",
+                "hosted_item": "explain-reflection-a---room-20"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -774,6 +902,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room b-00"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room b-00",
+                "hosted_item": "explain-reflection-a---room-b-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -798,6 +930,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room b-00b"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room b-00b",
+                "hosted_item": "explain-reflection-a---room-b-00b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -822,6 +958,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room b-00c"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room b-00c",
+                "hosted_item": "explain-reflection-a---room-b-00c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -846,6 +986,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room b-01"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room b-01",
+                "hosted_item": "explain-reflection-a---room-b-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -870,6 +1014,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room b-02"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room b-02",
+                "hosted_item": "explain-reflection-a---room-b-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -894,6 +1042,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room b-02b"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room b-02b",
+                "hosted_item": "explain-reflection-a---room-b-02b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -918,6 +1070,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room b-03"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room b-03",
+                "hosted_item": "explain-reflection-a---room-b-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -942,6 +1098,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-00"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-00",
+                "hosted_item": "explain-reflection-a---room-boss-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -966,6 +1126,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-01"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-01",
+                "hosted_item": "explain-reflection-a---room-boss-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -990,6 +1154,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-02"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-02",
+                "hosted_item": "explain-reflection-a---room-boss-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1014,6 +1182,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-03"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-03",
+                "hosted_item": "explain-reflection-a---room-boss-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1038,6 +1210,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-04"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-04",
+                "hosted_item": "explain-reflection-a---room-boss-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1062,6 +1238,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-05"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-05",
+                "hosted_item": "explain-reflection-a---room-boss-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1086,6 +1266,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-06"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-06",
+                "hosted_item": "explain-reflection-a---room-boss-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1110,6 +1294,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-07"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-07",
+                "hosted_item": "explain-reflection-a---room-boss-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1134,6 +1322,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-08"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-08",
+                "hosted_item": "explain-reflection-a---room-boss-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1158,6 +1350,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-09"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-09",
+                "hosted_item": "explain-reflection-a---room-boss-09"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1182,6 +1378,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-10"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-10",
+                "hosted_item": "explain-reflection-a---room-boss-10"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1206,6 +1406,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-11"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-11",
+                "hosted_item": "explain-reflection-a---room-boss-11"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1230,6 +1434,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-12"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-12",
+                "hosted_item": "explain-reflection-a---room-boss-12"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1254,6 +1462,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-13"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-13",
+                "hosted_item": "explain-reflection-a---room-boss-13"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1278,6 +1490,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-14"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-14",
+                "hosted_item": "explain-reflection-a---room-boss-14"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1302,6 +1518,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-15"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-15",
+                "hosted_item": "explain-reflection-a---room-boss-15"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1326,6 +1546,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-16"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-16",
+                "hosted_item": "explain-reflection-a---room-boss-16"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1350,6 +1574,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-17"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-17",
+                "hosted_item": "explain-reflection-a---room-boss-17"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1374,6 +1602,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-18"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-18",
+                "hosted_item": "explain-reflection-a---room-boss-18"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1398,6 +1630,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-19"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-19",
+                "hosted_item": "explain-reflection-a---room-boss-19"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1422,6 +1658,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room boss-20"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room boss-20",
+                "hosted_item": "explain-reflection-a---room-boss-20"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1446,6 +1686,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room after-00"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room after-00",
+                "hosted_item": "explain-reflection-a---room-after-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1470,6 +1714,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room after-01"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room after-01",
+                "hosted_item": "explain-reflection-a---room-after-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",

@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Crystal Heart?"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Crystal Heart?",
+                "hosted_item": "explain-farewell---crystal-heart"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/heart_unopened.png",
@@ -33,6 +37,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Secret Car"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Secret Car",
+                "hosted_item": "explain-farewell---secret-car"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/car_unopened.png",
@@ -61,6 +69,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Internet Car"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Internet Car",
+                "hosted_item": "explain-farewell---internet-car"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/car_unopened.png",
@@ -87,6 +99,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Level Clear"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Level Clear",
+                "hosted_item": "explain-farewell---level-clear"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/clear_unopened.png",

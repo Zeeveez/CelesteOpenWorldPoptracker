@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9c,^$CanAccess|Core C - Room 01 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Core C - Room 01 Binoculars",
+                "hosted_item": "explain-core-c---room-01-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -31,6 +35,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9c,^$CanAccess|Core C - Room 02 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Core C - Room 02 Binoculars",
+                "hosted_item": "explain-core-c---room-02-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",

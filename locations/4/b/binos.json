@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge B - Room b-02 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge B - Room b-02 Binoculars",
+                "hosted_item": "explain-golden-ridge-b---room-b-02-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge B - Room c-03 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge B - Room c-03 Binoculars",
+                "hosted_item": "explain-golden-ridge-b---room-c-03-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge B - Room d-01 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge B - Room d-01 Binoculars",
+                "hosted_item": "explain-golden-ridge-b---room-d-01-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -78,6 +90,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge B - Room end Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge B - Room end Binoculars",
+                "hosted_item": "explain-golden-ridge-b---room-end-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",

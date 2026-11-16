@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Golden Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Golden Strawberry",
+                "hosted_item": "explain-celestial-resort-a---golden-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/golden_unopened.png",
@@ -29,6 +33,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room s2 Strawberry 1"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room s2 Strawberry 1",
+                "hosted_item": "explain-celestial-resort-a---room-s2-strawberry-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -52,6 +60,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room s2 Strawberry 2"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room s2 Strawberry 2",
+                "hosted_item": "explain-celestial-resort-a---room-s2-strawberry-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -75,6 +87,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room s3 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room s3 Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-s3-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -98,6 +114,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 00-a Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 00-a Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-00-a-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -121,6 +141,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 00-b Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 00-b Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-00-b-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -144,6 +168,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 04-b Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 04-b Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-04-b-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -167,6 +195,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 06-a Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 06-a Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-06-a-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/winged_berry_unopened.png",
@@ -190,6 +222,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 07-b Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 07-b Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-07-b-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -213,6 +249,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 06-b Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 06-b Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-06-b-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -236,6 +276,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 06-c Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 06-c Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-06-c-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -259,6 +303,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 05-c Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 05-c Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-05-c-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -282,6 +330,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 12-y Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 12-y Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-12-y-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -305,6 +357,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 10-y Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 10-y Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-10-y-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -328,6 +384,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 12-c Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 12-c Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-12-c-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -351,6 +411,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 11-d Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 11-d Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-11-d-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -374,6 +438,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 13-b Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 13-b Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-13-b-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/winged_berry_unopened.png",
@@ -397,6 +465,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 13-x Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 13-x Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-13-x-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -420,6 +492,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 08-x Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 08-x Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-08-x-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -443,6 +519,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 06-d Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 06-d Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-06-d-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -466,6 +546,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 04-c Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 04-c Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-04-c-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -489,6 +573,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 03-b Strawberry 1"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 03-b Strawberry 1",
+                "hosted_item": "explain-celestial-resort-a---room-03-b-strawberry-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -512,6 +600,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 03-b Strawberry 2"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 03-b Strawberry 2",
+                "hosted_item": "explain-celestial-resort-a---room-03-b-strawberry-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -535,6 +627,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room roof03 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room roof03 Strawberry",
+                "hosted_item": "explain-celestial-resort-a---room-roof03-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -558,6 +654,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room roof06 Strawberry 1"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room roof06 Strawberry 1",
+                "hosted_item": "explain-celestial-resort-a---room-roof06-strawberry-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -581,6 +681,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room roof06 Strawberry 2"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room roof06 Strawberry 2",
+                "hosted_item": "explain-celestial-resort-a---room-roof06-strawberry-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",

@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Cassette"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Cassette",
+                "hosted_item": "explain-golden-ridge-a---cassette"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/cassette_unopened.png",
@@ -29,6 +33,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Crystal Heart"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Crystal Heart",
+                "hosted_item": "explain-golden-ridge-a---crystal-heart"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/heart_unopened.png",
@@ -52,6 +60,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge A - Level Clear"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge A - Level Clear",
+                "hosted_item": "explain-golden-ridge-a---level-clear"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/clear_unopened.png",

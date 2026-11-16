@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room s0"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room s0",
+                "hosted_item": "explain-celestial-resort-a---room-s0"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room s1"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room s1",
+                "hosted_item": "explain-celestial-resort-a---room-s1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room s2"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room s2",
+                "hosted_item": "explain-celestial-resort-a---room-s2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -78,6 +90,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room s3"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room s3",
+                "hosted_item": "explain-celestial-resort-a---room-s3"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -102,6 +118,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 0x-a"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 0x-a",
+                "hosted_item": "explain-celestial-resort-a---room-0x-a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -126,6 +146,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 00-a"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 00-a",
+                "hosted_item": "explain-celestial-resort-a---room-00-a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -150,6 +174,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 02-a"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 02-a",
+                "hosted_item": "explain-celestial-resort-a---room-02-a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -174,6 +202,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 02-b"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 02-b",
+                "hosted_item": "explain-celestial-resort-a---room-02-b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -205,6 +237,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 01-b"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 01-b",
+                "hosted_item": "explain-celestial-resort-a---room-01-b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -229,6 +265,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 00-b"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 00-b",
+                "hosted_item": "explain-celestial-resort-a---room-00-b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -253,6 +293,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 00-c"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 00-c",
+                "hosted_item": "explain-celestial-resort-a---room-00-c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -277,6 +321,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 0x-b"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 0x-b",
+                "hosted_item": "explain-celestial-resort-a---room-0x-b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -301,6 +349,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 03-a"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 03-a",
+                "hosted_item": "explain-celestial-resort-a---room-03-a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -325,6 +377,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 04-b"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 04-b",
+                "hosted_item": "explain-celestial-resort-a---room-04-b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -356,6 +412,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 05-a"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 05-a",
+                "hosted_item": "explain-celestial-resort-a---room-05-a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -380,6 +440,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 06-a"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 06-a",
+                "hosted_item": "explain-celestial-resort-a---room-06-a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -404,6 +468,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 07-a"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 07-a",
+                "hosted_item": "explain-celestial-resort-a---room-07-a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -428,6 +496,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 07-b"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 07-b",
+                "hosted_item": "explain-celestial-resort-a---room-07-b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -452,6 +524,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 06-b"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 06-b",
+                "hosted_item": "explain-celestial-resort-a---room-06-b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -476,6 +552,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 06-c"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 06-c",
+                "hosted_item": "explain-celestial-resort-a---room-06-c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -500,6 +580,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 05-c"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 05-c",
+                "hosted_item": "explain-celestial-resort-a---room-05-c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -524,6 +608,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 08-c"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 08-c",
+                "hosted_item": "explain-celestial-resort-a---room-08-c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -548,6 +636,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 08-b"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 08-b",
+                "hosted_item": "explain-celestial-resort-a---room-08-b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -572,6 +664,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 01-c"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 01-c",
+                "hosted_item": "explain-celestial-resort-a---room-01-c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -603,6 +699,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 08-a"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 08-a",
+                "hosted_item": "explain-celestial-resort-a---room-08-a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -627,6 +727,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 09-b"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 09-b",
+                "hosted_item": "explain-celestial-resort-a---room-09-b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -651,6 +755,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 11-x"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 11-x",
+                "hosted_item": "explain-celestial-resort-a---room-11-x"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -675,6 +783,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 11-y"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 11-y",
+                "hosted_item": "explain-celestial-resort-a---room-11-y"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -699,6 +811,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 12-y"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 12-y",
+                "hosted_item": "explain-celestial-resort-a---room-12-y"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -723,6 +839,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 11-z"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 11-z",
+                "hosted_item": "explain-celestial-resort-a---room-11-z"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -747,6 +867,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 10-z"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 10-z",
+                "hosted_item": "explain-celestial-resort-a---room-10-z"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -771,6 +895,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 10-y"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 10-y",
+                "hosted_item": "explain-celestial-resort-a---room-10-y"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -795,6 +923,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 10-x"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 10-x",
+                "hosted_item": "explain-celestial-resort-a---room-10-x"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -819,6 +951,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 10-c"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 10-c",
+                "hosted_item": "explain-celestial-resort-a---room-10-c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -843,6 +979,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 11-c"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 11-c",
+                "hosted_item": "explain-celestial-resort-a---room-11-c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -867,6 +1007,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 12-c"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 12-c",
+                "hosted_item": "explain-celestial-resort-a---room-12-c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -891,6 +1035,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 12-d"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 12-d",
+                "hosted_item": "explain-celestial-resort-a---room-12-d"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -915,6 +1063,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 11-d"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 11-d",
+                "hosted_item": "explain-celestial-resort-a---room-11-d"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -939,6 +1091,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 10-d"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 10-d",
+                "hosted_item": "explain-celestial-resort-a---room-10-d"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -963,6 +1119,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 11-b"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 11-b",
+                "hosted_item": "explain-celestial-resort-a---room-11-b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -987,6 +1147,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 12-b"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 12-b",
+                "hosted_item": "explain-celestial-resort-a---room-12-b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1011,6 +1175,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 13-b"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 13-b",
+                "hosted_item": "explain-celestial-resort-a---room-13-b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1035,6 +1203,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 13-a"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 13-a",
+                "hosted_item": "explain-celestial-resort-a---room-13-a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1059,6 +1231,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 13-x"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 13-x",
+                "hosted_item": "explain-celestial-resort-a---room-13-x"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1083,6 +1259,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 12-x"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 12-x",
+                "hosted_item": "explain-celestial-resort-a---room-12-x"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1107,6 +1287,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 11-a"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 11-a",
+                "hosted_item": "explain-celestial-resort-a---room-11-a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1131,6 +1315,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 08-x"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 08-x",
+                "hosted_item": "explain-celestial-resort-a---room-08-x"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1155,6 +1343,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 09-d"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 09-d",
+                "hosted_item": "explain-celestial-resort-a---room-09-d"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1179,6 +1371,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 08-d"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 08-d",
+                "hosted_item": "explain-celestial-resort-a---room-08-d"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1203,6 +1399,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 06-d"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 06-d",
+                "hosted_item": "explain-celestial-resort-a---room-06-d"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1227,6 +1427,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 04-d"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 04-d",
+                "hosted_item": "explain-celestial-resort-a---room-04-d"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1251,6 +1455,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 04-c"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 04-c",
+                "hosted_item": "explain-celestial-resort-a---room-04-c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1275,6 +1483,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 02-c"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 02-c",
+                "hosted_item": "explain-celestial-resort-a---room-02-c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1299,6 +1511,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 03-b"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 03-b",
+                "hosted_item": "explain-celestial-resort-a---room-03-b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1323,6 +1539,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 02-d"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 02-d",
+                "hosted_item": "explain-celestial-resort-a---room-02-d"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1347,6 +1567,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room 00-d"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room 00-d",
+                "hosted_item": "explain-celestial-resort-a---room-00-d"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1371,6 +1595,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room roof00"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room roof00",
+                "hosted_item": "explain-celestial-resort-a---room-roof00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1395,6 +1623,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room roof01"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room roof01",
+                "hosted_item": "explain-celestial-resort-a---room-roof01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1419,6 +1651,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room roof02"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room roof02",
+                "hosted_item": "explain-celestial-resort-a---room-roof02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1443,6 +1679,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room roof03"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room roof03",
+                "hosted_item": "explain-celestial-resort-a---room-roof03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1467,6 +1707,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room roof04"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room roof04",
+                "hosted_item": "explain-celestial-resort-a---room-roof04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1491,6 +1735,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room roof05"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room roof05",
+                "hosted_item": "explain-celestial-resort-a---room-roof05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1515,6 +1763,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room roof06b"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room roof06b",
+                "hosted_item": "explain-celestial-resort-a---room-roof06b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1539,6 +1791,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room roof06"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room roof06",
+                "hosted_item": "explain-celestial-resort-a---room-roof06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -1563,6 +1819,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Room roof07"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Room roof07",
+                "hosted_item": "explain-celestial-resort-a---room-roof07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",

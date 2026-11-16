@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - 500 M"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - 500 M",
+                "hosted_item": "explain-the-summit-a---500-m"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - 1000 M"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - 1000 M",
+                "hosted_item": "explain-the-summit-a---1000-m"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - 1500 M"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - 1500 M",
+                "hosted_item": "explain-the-summit-a---1500-m"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -78,6 +90,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - 2000 M"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - 2000 M",
+                "hosted_item": "explain-the-summit-a---2000-m"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -102,6 +118,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - 2500 M"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - 2500 M",
+                "hosted_item": "explain-the-summit-a---2500-m"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -126,6 +146,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - 3000 M"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - 3000 M",
+                "hosted_item": "explain-the-summit-a---3000-m"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",

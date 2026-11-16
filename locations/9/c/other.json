@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9c,^$CanAccess|Core C - Level Clear"
                 ]
+            },
+            {
+                "name": "Explain: Core C - Level Clear",
+                "hosted_item": "explain-core-c---level-clear"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/clear_unopened.png",

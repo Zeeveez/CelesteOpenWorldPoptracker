@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Golden Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Golden Strawberry",
+                "hosted_item": "explain-mirror-temple-a---golden-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/golden_unopened.png",
@@ -29,6 +33,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-00x Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-00x Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-a-00x-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -52,6 +60,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-01 Strawberry 1"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-01 Strawberry 1",
+                "hosted_item": "explain-mirror-temple-a---room-a-01-strawberry-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -75,6 +87,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-01 Strawberry 2"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-01 Strawberry 2",
+                "hosted_item": "explain-mirror-temple-a---room-a-01-strawberry-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -98,6 +114,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-02 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-02 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-a-02-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -121,6 +141,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-03 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-03 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-a-03-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -144,6 +168,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-04 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-04 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-a-04-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -167,6 +195,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-05 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-05 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-a-05-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -190,6 +222,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-06 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-06 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-a-06-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -213,6 +249,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-07 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-07 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-a-07-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -236,6 +276,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-11 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-11 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-a-11-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -259,6 +303,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-15 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-15 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-a-15-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -282,6 +330,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room a-14 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room a-14 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-a-14-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -305,6 +357,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-18 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-18 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-b-18-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -328,6 +384,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-01c Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-01c Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-b-01c-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -351,6 +411,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-20 Strawberry 1"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-20 Strawberry 1",
+                "hosted_item": "explain-mirror-temple-a---room-b-20-strawberry-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -374,6 +438,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-20 Strawberry 2"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-20 Strawberry 2",
+                "hosted_item": "explain-mirror-temple-a---room-b-20-strawberry-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -397,6 +465,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-21 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-21 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-b-21-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/winged_berry_unopened.png",
@@ -420,6 +492,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-03 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-03 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-b-03-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -443,6 +519,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-05 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-05 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-b-05-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -466,6 +546,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-10 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-10 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-b-10-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -489,6 +573,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-12 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-12 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-b-12-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -512,6 +600,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-17 Strawberry 2"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-17 Strawberry 2",
+                "hosted_item": "explain-mirror-temple-a---room-b-17-strawberry-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/seeded_berry_unopened.png",
@@ -535,6 +627,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room b-17 Strawberry 1"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room b-17 Strawberry 1",
+                "hosted_item": "explain-mirror-temple-a---room-b-17-strawberry-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -558,6 +654,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room c-08 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room c-08 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-c-08-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -581,6 +681,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-04 Strawberry 2"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-04 Strawberry 2",
+                "hosted_item": "explain-mirror-temple-a---room-d-04-strawberry-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -604,6 +708,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-04 Strawberry 1"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-04 Strawberry 1",
+                "hosted_item": "explain-mirror-temple-a---room-d-04-strawberry-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -627,6 +735,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-15 Strawberry 2"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-15 Strawberry 2",
+                "hosted_item": "explain-mirror-temple-a---room-d-15-strawberry-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -650,6 +762,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-15 Strawberry 1"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-15 Strawberry 1",
+                "hosted_item": "explain-mirror-temple-a---room-d-15-strawberry-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -673,6 +789,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-13 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-13 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-d-13-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -696,6 +816,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room d-19 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room d-19 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-d-19-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -719,6 +843,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Room e-06 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Room e-06 Strawberry",
+                "hosted_item": "explain-mirror-temple-a---room-e-06-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",

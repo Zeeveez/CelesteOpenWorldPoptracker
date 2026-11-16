@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Room d3 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Room d3 Binoculars",
+                "hosted_item": "explain-old-site-a---room-d3-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",

@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge C - Room 00"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge C - Room 00",
+                "hosted_item": "explain-golden-ridge-c---room-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge C - Room 01"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge C - Room 01",
+                "hosted_item": "explain-golden-ridge-c---room-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge C - Room 02"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge C - Room 02",
+                "hosted_item": "explain-golden-ridge-c---room-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",

@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 1"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 1",
+                "hosted_item": "explain-forsaken-city-a---room-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 2"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 2",
+                "hosted_item": "explain-forsaken-city-a---room-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 3"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 3",
+                "hosted_item": "explain-forsaken-city-a---room-3"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -78,6 +90,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 4"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 4",
+                "hosted_item": "explain-forsaken-city-a---room-4"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -102,6 +118,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 3b"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 3b",
+                "hosted_item": "explain-forsaken-city-a---room-3b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -126,6 +146,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 5"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 5",
+                "hosted_item": "explain-forsaken-city-a---room-5"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -150,6 +174,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 5z"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 5z",
+                "hosted_item": "explain-forsaken-city-a---room-5z"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -174,6 +202,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 5a"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 5a",
+                "hosted_item": "explain-forsaken-city-a---room-5a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -198,6 +230,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 6"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 6",
+                "hosted_item": "explain-forsaken-city-a---room-6"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -222,6 +258,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 6z"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 6z",
+                "hosted_item": "explain-forsaken-city-a---room-6z"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -246,6 +286,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 6zb"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 6zb",
+                "hosted_item": "explain-forsaken-city-a---room-6zb"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -270,6 +314,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 7zb"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 7zb",
+                "hosted_item": "explain-forsaken-city-a---room-7zb"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -294,6 +342,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 6a"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 6a",
+                "hosted_item": "explain-forsaken-city-a---room-6a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -318,6 +370,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 6b"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 6b",
+                "hosted_item": "explain-forsaken-city-a---room-6b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -342,6 +398,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room s0"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room s0",
+                "hosted_item": "explain-forsaken-city-a---room-s0"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -366,6 +426,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room s1"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room s1",
+                "hosted_item": "explain-forsaken-city-a---room-s1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -390,6 +454,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 6c"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 6c",
+                "hosted_item": "explain-forsaken-city-a---room-6c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -414,6 +482,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 7"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 7",
+                "hosted_item": "explain-forsaken-city-a---room-7"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -438,6 +510,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 7z"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 7z",
+                "hosted_item": "explain-forsaken-city-a---room-7z"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -462,6 +538,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 8z"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 8z",
+                "hosted_item": "explain-forsaken-city-a---room-8z"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -486,6 +566,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 8zb"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 8zb",
+                "hosted_item": "explain-forsaken-city-a---room-8zb"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -510,6 +594,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 8"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 8",
+                "hosted_item": "explain-forsaken-city-a---room-8"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -534,6 +622,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 7a"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 7a",
+                "hosted_item": "explain-forsaken-city-a---room-7a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -558,6 +650,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 9z"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 9z",
+                "hosted_item": "explain-forsaken-city-a---room-9z"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -582,6 +678,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 8b"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 8b",
+                "hosted_item": "explain-forsaken-city-a---room-8b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -606,6 +706,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 9"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 9",
+                "hosted_item": "explain-forsaken-city-a---room-9"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -630,6 +734,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 9b"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 9b",
+                "hosted_item": "explain-forsaken-city-a---room-9b"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -654,6 +762,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 9c"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 9c",
+                "hosted_item": "explain-forsaken-city-a---room-9c"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -678,6 +790,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 10"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 10",
+                "hosted_item": "explain-forsaken-city-a---room-10"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -702,6 +818,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 10z"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 10z",
+                "hosted_item": "explain-forsaken-city-a---room-10z"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -726,6 +846,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 10zb"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 10zb",
+                "hosted_item": "explain-forsaken-city-a---room-10zb"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -750,6 +874,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 11"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 11",
+                "hosted_item": "explain-forsaken-city-a---room-11"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -774,6 +902,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 11z"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 11z",
+                "hosted_item": "explain-forsaken-city-a---room-11z"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -798,6 +930,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 10a"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 10a",
+                "hosted_item": "explain-forsaken-city-a---room-10a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -822,6 +958,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 12"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 12",
+                "hosted_item": "explain-forsaken-city-a---room-12"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -846,6 +986,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 12z"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 12z",
+                "hosted_item": "explain-forsaken-city-a---room-12z"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -870,6 +1014,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room 12a"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room 12a",
+                "hosted_item": "explain-forsaken-city-a---room-12a"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -894,6 +1042,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Room end"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Room end",
+                "hosted_item": "explain-forsaken-city-a---room-end"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",

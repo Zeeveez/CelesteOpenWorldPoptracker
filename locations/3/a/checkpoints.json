@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Huge Mess"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Huge Mess",
+                "hosted_item": "explain-celestial-resort-a---huge-mess"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Elevator Shaft"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Elevator Shaft",
+                "hosted_item": "explain-celestial-resort-a---elevator-shaft"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Presidential Suite"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Presidential Suite",
+                "hosted_item": "explain-celestial-resort-a---presidential-suite"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",

@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room a-04 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room a-04 Binoculars",
+                "hosted_item": "explain-farewell---room-a-04-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -34,6 +38,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room b-06 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room b-06 Binoculars",
+                "hosted_item": "explain-farewell---room-b-06-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -62,6 +70,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room d-00 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room d-00 Binoculars",
+                "hosted_item": "explain-farewell---room-d-00-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -90,6 +102,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room d-04 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room d-04 Binoculars",
+                "hosted_item": "explain-farewell---room-d-04-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -118,6 +134,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room d-03 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room d-03 Binoculars",
+                "hosted_item": "explain-farewell---room-d-03-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -146,6 +166,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room d-01 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room d-01 Binoculars",
+                "hosted_item": "explain-farewell---room-d-01-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -174,6 +198,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room d-02 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room d-02 Binoculars",
+                "hosted_item": "explain-farewell---room-d-02-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -202,6 +230,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room d-05 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room d-05 Binoculars",
+                "hosted_item": "explain-farewell---room-d-05-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -230,6 +262,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-00yb Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-00yb Binoculars",
+                "hosted_item": "explain-farewell---room-e-00yb-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -258,6 +294,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-00b Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-00b Binoculars",
+                "hosted_item": "explain-farewell---room-e-00b-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -286,6 +326,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-01 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-01 Binoculars",
+                "hosted_item": "explain-farewell---room-e-01-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -314,6 +358,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-02 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-02 Binoculars",
+                "hosted_item": "explain-farewell---room-e-02-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -342,6 +390,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-04 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-04 Binoculars",
+                "hosted_item": "explain-farewell---room-e-04-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -370,6 +422,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room e-08 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room e-08 Binoculars",
+                "hosted_item": "explain-farewell---room-e-08-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -398,6 +454,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room f-06 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room f-06 Binoculars",
+                "hosted_item": "explain-farewell---room-f-06-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -424,6 +484,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room f-07 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room f-07 Binoculars",
+                "hosted_item": "explain-farewell---room-f-07-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -450,6 +514,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room f-08 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room f-08 Binoculars",
+                "hosted_item": "explain-farewell---room-f-08-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -476,6 +544,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room f-09 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room f-09 Binoculars",
+                "hosted_item": "explain-farewell---room-f-09-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -502,6 +574,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room g-00 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room g-00 Binoculars",
+                "hosted_item": "explain-farewell---room-g-00-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -528,6 +604,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room g-04 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room g-04 Binoculars",
+                "hosted_item": "explain-farewell---room-g-04-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -554,6 +634,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room g-06 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room g-06 Binoculars",
+                "hosted_item": "explain-farewell---room-g-06-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -580,6 +664,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-01 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-01 Binoculars",
+                "hosted_item": "explain-farewell---room-h-01-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -606,6 +694,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-02 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-02 Binoculars",
+                "hosted_item": "explain-farewell---room-h-02-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -632,6 +724,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-03b Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-03b Binoculars",
+                "hosted_item": "explain-farewell---room-h-03b-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -658,6 +754,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-04 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-04 Binoculars",
+                "hosted_item": "explain-farewell---room-h-04-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -684,6 +784,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-05 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-05 Binoculars",
+                "hosted_item": "explain-farewell---room-h-05-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -710,6 +814,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-06b Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-06b Binoculars",
+                "hosted_item": "explain-farewell---room-h-06b-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -736,6 +844,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-07 Binoculars 1"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-07 Binoculars 1",
+                "hosted_item": "explain-farewell---room-h-07-binoculars-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -762,6 +874,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-07 Binoculars 2"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-07 Binoculars 2",
+                "hosted_item": "explain-farewell---room-h-07-binoculars-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -788,6 +904,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-08 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-08 Binoculars",
+                "hosted_item": "explain-farewell---room-h-08-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -814,6 +934,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room h-09 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room h-09 Binoculars",
+                "hosted_item": "explain-farewell---room-h-09-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -840,6 +964,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room i-00b Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room i-00b Binoculars",
+                "hosted_item": "explain-farewell---room-i-00b-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -866,6 +994,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room i-02 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room i-02 Binoculars",
+                "hosted_item": "explain-farewell---room-i-02-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -892,6 +1024,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room i-04 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room i-04 Binoculars",
+                "hosted_item": "explain-farewell---room-i-04-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -918,6 +1054,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room i-05 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room i-05 Binoculars",
+                "hosted_item": "explain-farewell---room-i-05-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -944,6 +1084,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-16 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-16 Binoculars",
+                "hosted_item": "explain-farewell---room-j-16-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -970,6 +1114,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room j-19 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room j-19 Binoculars",
+                "hosted_item": "explain-farewell---room-j-19-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -996,6 +1144,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room end-golden Binoculars 1"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room end-golden Binoculars 1",
+                "hosted_item": "explain-farewell---room-end-golden-binoculars-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -1020,6 +1172,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room end-golden Binoculars 2"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room end-golden Binoculars 2",
+                "hosted_item": "explain-farewell---room-end-golden-binoculars-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -1044,6 +1200,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Room end-golden Binoculars 3"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Room end-golden Binoculars 3",
+                "hosted_item": "explain-farewell---room-end-golden-binoculars-3"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",

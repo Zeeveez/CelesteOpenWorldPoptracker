@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7c,^$CanAccess|The Summit C - Level Clear"
                 ]
+            },
+            {
+                "name": "Explain: The Summit C - Level Clear",
+                "hosted_item": "explain-the-summit-c---level-clear"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/clear_unopened.png",

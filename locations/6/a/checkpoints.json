@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Hollows"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Hollows",
+                "hosted_item": "explain-reflection-a---hollows"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Reflection"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Reflection",
+                "hosted_item": "explain-reflection-a---reflection"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Rock Bottom"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Rock Bottom",
+                "hosted_item": "explain-reflection-a---rock-bottom"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -78,6 +90,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Resolution"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Resolution",
+                "hosted_item": "explain-reflection-a---resolution"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",

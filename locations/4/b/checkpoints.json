@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge B - Stepping Stones"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge B - Stepping Stones",
+                "hosted_item": "explain-golden-ridge-b---stepping-stones"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge B - Gusty Canyon"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge B - Gusty Canyon",
+                "hosted_item": "explain-golden-ridge-b---gusty-canyon"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Golden Ridge B - Eye of the Storm"
                 ]
+            },
+            {
+                "name": "Explain: Golden Ridge B - Eye of the Storm",
+                "hosted_item": "explain-golden-ridge-b---eye-of-the-storm"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",

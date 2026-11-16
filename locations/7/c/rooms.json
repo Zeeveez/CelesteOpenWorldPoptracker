@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7c,^$CanAccess|The Summit C - Room 01"
                 ]
+            },
+            {
+                "name": "Explain: The Summit C - Room 01",
+                "hosted_item": "explain-the-summit-c---room-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -31,6 +35,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7c,^$CanAccess|The Summit C - Room 02"
                 ]
+            },
+            {
+                "name": "Explain: The Summit C - Room 02",
+                "hosted_item": "explain-the-summit-c---room-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -56,6 +64,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7c,^$CanAccess|The Summit C - Room 03"
                 ]
+            },
+            {
+                "name": "Explain: The Summit C - Room 03",
+                "hosted_item": "explain-the-summit-c---room-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",

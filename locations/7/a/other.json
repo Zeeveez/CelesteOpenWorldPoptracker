@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Cassette"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Cassette",
+                "hosted_item": "explain-the-summit-a---cassette"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/cassette_unopened.png",
@@ -29,6 +33,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Level Clear"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Level Clear",
+                "hosted_item": "explain-the-summit-a---level-clear"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/clear_unopened.png",
@@ -52,6 +60,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7a,^$CanAccess|The Summit A - Crystal Heart"
                 ]
+            },
+            {
+                "name": "Explain: The Summit A - Crystal Heart",
+                "hosted_item": "explain-the-summit-a---crystal-heart"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/heart_unopened.png",

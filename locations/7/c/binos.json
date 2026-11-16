@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7c,^$CanAccess|The Summit C - Room 01 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: The Summit C - Room 01 Binoculars",
+                "hosted_item": "explain-the-summit-c---room-01-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -31,6 +35,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7c,^$CanAccess|The Summit C - Room 03 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: The Summit C - Room 03 Binoculars",
+                "hosted_item": "explain-the-summit-c---room-03-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",

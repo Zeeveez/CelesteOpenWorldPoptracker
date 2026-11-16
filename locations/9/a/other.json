@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9a,^$CanAccess|Core A - Car"
                 ]
+            },
+            {
+                "name": "Explain: Core A - Car",
+                "hosted_item": "explain-core-a---car"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/car_unopened.png",
@@ -31,6 +35,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9a,^$CanAccess|Core A - Level Clear"
                 ]
+            },
+            {
+                "name": "Explain: Core A - Level Clear",
+                "hosted_item": "explain-core-a---level-clear"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/clear_unopened.png",
@@ -55,6 +63,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9a,^$CanAccess|Core A - Cassette"
                 ]
+            },
+            {
+                "name": "Explain: Core A - Cassette",
+                "hosted_item": "explain-core-a---cassette"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/cassette_unopened.png",

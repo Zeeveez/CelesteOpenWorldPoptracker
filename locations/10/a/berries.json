@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Golden Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Golden Strawberry",
+                "hosted_item": "explain-farewell---golden-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/golden_unopened.png",
@@ -29,6 +33,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Moon Berry"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Moon Berry",
+                "hosted_item": "explain-farewell---moon-berry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/moon_berry_unopened.png",

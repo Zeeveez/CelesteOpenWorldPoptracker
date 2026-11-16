@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple B - Level Clear"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple B - Level Clear",
+                "hosted_item": "explain-mirror-temple-b---level-clear"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/clear_unopened.png",

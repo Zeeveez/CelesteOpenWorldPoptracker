@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Front Door Key"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Front Door Key",
+                "hosted_item": "explain-celestial-resort-a---front-door-key"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Hallway Key 1"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Hallway Key 1",
+                "hosted_item": "explain-celestial-resort-a---hallway-key-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Hallway Key 2"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Hallway Key 2",
+                "hosted_item": "explain-celestial-resort-a---hallway-key-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",
@@ -78,6 +90,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Huge Mess Key"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Huge Mess Key",
+                "hosted_item": "explain-celestial-resort-a---huge-mess-key"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",
@@ -102,6 +118,10 @@
                 "access_rules": [
                     "^$CanAccess|Celestial Resort A - Presidential Suite Key"
                 ]
+            },
+            {
+                "name": "Explain: Celestial Resort A - Presidential Suite Key",
+                "hosted_item": "explain-celestial-resort-a---presidential-suite-key"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",

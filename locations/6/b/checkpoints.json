@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection B - Reflection"
                 ]
+            },
+            {
+                "name": "Explain: Reflection B - Reflection",
+                "hosted_item": "explain-reflection-b---reflection"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection B - Rock Bottom"
                 ]
+            },
+            {
+                "name": "Explain: Reflection B - Rock Bottom",
+                "hosted_item": "explain-reflection-b---rock-bottom"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection B - Reprieve"
                 ]
+            },
+            {
+                "name": "Explain: Reflection B - Reprieve",
+                "hosted_item": "explain-reflection-b---reprieve"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",

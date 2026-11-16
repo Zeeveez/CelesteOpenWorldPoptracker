@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Crystal Heart"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Crystal Heart",
+                "hosted_item": "explain-forsaken-city-a---crystal-heart"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/heart_unopened.png",
@@ -29,6 +33,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Level Clear"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Level Clear",
+                "hosted_item": "explain-forsaken-city-a---level-clear"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/clear_unopened.png",
@@ -52,6 +60,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City A - Cassette"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City A - Cassette",
+                "hosted_item": "explain-forsaken-city-a---cassette"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/cassette_unopened.png",

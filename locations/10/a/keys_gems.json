@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Power Source Key 1"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Power Source Key 1",
+                "hosted_item": "explain-farewell---power-source-key-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",
@@ -34,6 +38,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Power Source Key 2"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Power Source Key 2",
+                "hosted_item": "explain-farewell---power-source-key-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",
@@ -62,6 +70,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Power Source Key 3"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Power Source Key 3",
+                "hosted_item": "explain-farewell---power-source-key-3"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",
@@ -90,6 +102,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Power Source Key 4"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Power Source Key 4",
+                "hosted_item": "explain-farewell---power-source-key-4"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",
@@ -118,6 +134,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Power Source Key 5"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Power Source Key 5",
+                "hosted_item": "explain-farewell---power-source-key-5"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",

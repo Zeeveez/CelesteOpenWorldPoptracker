@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Into the Core"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Into the Core",
+                "hosted_item": "explain-core-b---into-the-core"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -31,6 +35,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Burning or Freezing"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Burning or Freezing",
+                "hosted_item": "explain-core-b---burning-or-freezing"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -56,6 +64,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Heartbeat"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Heartbeat",
+                "hosted_item": "explain-core-b---heartbeat"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",

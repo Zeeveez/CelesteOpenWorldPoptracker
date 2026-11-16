@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Room 04e Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Room 04e Binoculars",
+                "hosted_item": "explain-reflection-a---room-04e-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",

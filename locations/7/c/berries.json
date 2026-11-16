@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasChapterAccess|7c,^$CanAccess|The Summit C - Golden Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: The Summit C - Golden Strawberry",
+                "hosted_item": "explain-the-summit-c---golden-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/golden_unopened.png",

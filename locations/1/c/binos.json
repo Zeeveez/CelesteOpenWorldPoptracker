@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City C - Room 01 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City C - Room 01 Binoculars",
+                "hosted_item": "explain-forsaken-city-c---room-01-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Forsaken City C - Room 02 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Forsaken City C - Room 02 Binoculars",
+                "hosted_item": "explain-forsaken-city-c---room-02-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",

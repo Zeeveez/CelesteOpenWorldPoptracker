@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Entrance Key"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Entrance Key",
+                "hosted_item": "explain-mirror-temple-a---entrance-key"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Depths Key"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Depths Key",
+                "hosted_item": "explain-mirror-temple-a---depths-key"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Search Key 1"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Search Key 1",
+                "hosted_item": "explain-mirror-temple-a---search-key-1"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",
@@ -78,6 +90,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Search Key 2"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Search Key 2",
+                "hosted_item": "explain-mirror-temple-a---search-key-2"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",
@@ -102,6 +118,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple A - Search Key 3"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple A - Search Key 3",
+                "hosted_item": "explain-mirror-temple-a---search-key-3"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/key_unopened.png",

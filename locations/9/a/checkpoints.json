@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9a,^$CanAccess|Core A - Into the Core"
                 ]
+            },
+            {
+                "name": "Explain: Core A - Into the Core",
+                "hosted_item": "explain-core-a---into-the-core"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -31,6 +35,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9a,^$CanAccess|Core A - Hot and Cold"
                 ]
+            },
+            {
+                "name": "Explain: Core A - Hot and Cold",
+                "hosted_item": "explain-core-a---hot-and-cold"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -56,6 +64,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9a,^$CanAccess|Core A - Heart of the Mountain"
                 ]
+            },
+            {
+                "name": "Explain: Core A - Heart of the Mountain",
+                "hosted_item": "explain-core-a---heart-of-the-mountain"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",

@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Mirror Temple C - Golden Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Mirror Temple C - Golden Strawberry",
+                "hosted_item": "explain-mirror-temple-c---golden-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/golden_unopened.png",

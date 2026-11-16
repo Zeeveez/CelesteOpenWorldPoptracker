@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9a,^$CanAccess|Core A - Golden Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Core A - Golden Strawberry",
+                "hosted_item": "explain-core-a---golden-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/golden_unopened.png",
@@ -30,6 +34,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9a,^$CanAccess|Core A - Room b-06 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Core A - Room b-06 Strawberry",
+                "hosted_item": "explain-core-a---room-b-06-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -54,6 +62,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9a,^$CanAccess|Core A - Room c-00b Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Core A - Room c-00b Strawberry",
+                "hosted_item": "explain-core-a---room-c-00b-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -78,6 +90,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9a,^$CanAccess|Core A - Room c-02 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Core A - Room c-02 Strawberry",
+                "hosted_item": "explain-core-a---room-c-02-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -102,6 +118,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9a,^$CanAccess|Core A - Room c-03b Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Core A - Room c-03b Strawberry",
+                "hosted_item": "explain-core-a---room-c-03b-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",
@@ -126,6 +146,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9a,^$CanAccess|Core A - Room d-06 Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Core A - Room d-06 Strawberry",
+                "hosted_item": "explain-core-a---room-d-06-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/berry_unopened.png",

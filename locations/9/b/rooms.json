@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room 00"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room 00",
+                "hosted_item": "explain-core-b---room-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -31,6 +35,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room 01"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room 01",
+                "hosted_item": "explain-core-b---room-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -56,6 +64,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room a-00"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room a-00",
+                "hosted_item": "explain-core-b---room-a-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -81,6 +93,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room a-01"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room a-01",
+                "hosted_item": "explain-core-b---room-a-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -106,6 +122,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room a-02"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room a-02",
+                "hosted_item": "explain-core-b---room-a-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -131,6 +151,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room a-03"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room a-03",
+                "hosted_item": "explain-core-b---room-a-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -156,6 +180,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room a-04"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room a-04",
+                "hosted_item": "explain-core-b---room-a-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -181,6 +209,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room a-05"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room a-05",
+                "hosted_item": "explain-core-b---room-a-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -206,6 +238,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room b-00"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room b-00",
+                "hosted_item": "explain-core-b---room-b-00"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -231,6 +267,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room b-01"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room b-01",
+                "hosted_item": "explain-core-b---room-b-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -256,6 +296,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room b-02"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room b-02",
+                "hosted_item": "explain-core-b---room-b-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -281,6 +325,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room b-03"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room b-03",
+                "hosted_item": "explain-core-b---room-b-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -306,6 +354,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room b-04"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room b-04",
+                "hosted_item": "explain-core-b---room-b-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -331,6 +383,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room b-05"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room b-05",
+                "hosted_item": "explain-core-b---room-b-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -356,6 +412,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room c-01"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room c-01",
+                "hosted_item": "explain-core-b---room-c-01"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -381,6 +441,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room c-02"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room c-02",
+                "hosted_item": "explain-core-b---room-c-02"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -406,6 +470,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room c-03"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room c-03",
+                "hosted_item": "explain-core-b---room-c-03"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -431,6 +499,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room c-04"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room c-04",
+                "hosted_item": "explain-core-b---room-c-04"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -456,6 +528,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room c-05"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room c-05",
+                "hosted_item": "explain-core-b---room-c-05"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -481,6 +557,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room c-06"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room c-06",
+                "hosted_item": "explain-core-b---room-c-06"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -506,6 +586,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room c-08"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room c-08",
+                "hosted_item": "explain-core-b---room-c-08"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -531,6 +615,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room c-07"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room c-07",
+                "hosted_item": "explain-core-b---room-c-07"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",
@@ -556,6 +644,10 @@
                 "access_rules": [
                     "$HasChapterAccess|9b,^$CanAccess|Core B - Room space"
                 ]
+            },
+            {
+                "name": "Explain: Core B - Room space",
+                "hosted_item": "explain-core-b---room-space"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/room_unopened.png",

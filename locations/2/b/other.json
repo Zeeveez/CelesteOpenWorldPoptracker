@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site B - Level Clear"
                 ]
+            },
+            {
+                "name": "Explain: Old Site B - Level Clear",
+                "hosted_item": "explain-old-site-b---level-clear"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/clear_unopened.png",

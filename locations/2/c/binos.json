@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site C - Room 02 Binoculars"
                 ]
+            },
+            {
+                "name": "Explain: Old Site C - Room 02 Binoculars",
+                "hosted_item": "explain-old-site-c---room-02-binoculars"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/bino_unopened.png",

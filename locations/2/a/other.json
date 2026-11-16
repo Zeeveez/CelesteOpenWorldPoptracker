@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Cassette"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Cassette",
+                "hosted_item": "explain-old-site-a---cassette"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/cassette_unopened.png",
@@ -29,6 +33,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Crystal Heart"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Crystal Heart",
+                "hosted_item": "explain-old-site-a---crystal-heart"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/heart_unopened.png",
@@ -52,6 +60,10 @@
                 "access_rules": [
                     "^$CanAccess|Old Site A - Level Clear"
                 ]
+            },
+            {
+                "name": "Explain: Old Site A - Level Clear",
+                "hosted_item": "explain-old-site-a---level-clear"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/clear_unopened.png",

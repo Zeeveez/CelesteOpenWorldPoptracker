@@ -6,6 +6,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Singular"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Singular",
+                "hosted_item": "explain-farewell---singular"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -34,6 +38,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Power Source"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Power Source",
+                "hosted_item": "explain-farewell---power-source"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -62,6 +70,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Remembered"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Remembered",
+                "hosted_item": "explain-farewell---remembered"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -90,6 +102,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Event Horizon"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Event Horizon",
+                "hosted_item": "explain-farewell---event-horizon"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -116,6 +132,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Determination"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Determination",
+                "hosted_item": "explain-farewell---determination"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -142,6 +162,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Stubbornness"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Stubbornness",
+                "hosted_item": "explain-farewell---stubbornness"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -168,6 +192,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Reconciliation"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Reconciliation",
+                "hosted_item": "explain-farewell---reconciliation"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",
@@ -194,6 +222,10 @@
                 "access_rules": [
                     "$HasFarewellAccess,^$CanAccess|Farewell - Farewell"
                 ]
+            },
+            {
+                "name": "Explain: Farewell - Farewell",
+                "hosted_item": "explain-farewell---farewell"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/checkpoint_unopened.png",

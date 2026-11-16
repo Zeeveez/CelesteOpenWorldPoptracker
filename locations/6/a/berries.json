@@ -6,6 +6,10 @@
                 "access_rules": [
                     "^$CanAccess|Reflection A - Golden Strawberry"
                 ]
+            },
+            {
+                "name": "Explain: Reflection A - Golden Strawberry",
+                "hosted_item": "explain-reflection-a---golden-strawberry"
             }
         ],
         "chest_unopened_img": "images/icons/collectables/location_chests/golden_unopened.png",
