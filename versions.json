@@ -1,6 +1,24 @@
 {
     "versions": [
         {
+            "package_version": "2.1.3",
+            "download_url": "https://github.com/Zeeveez/CelesteOpenWorldPoptracker/archive/refs/tags/v2.1.3.zip",
+            "sha256": "DA534333C1AF6AD840C6116DBCA6BAD10CE4CD6D109374EA26703BE9A6F91984",
+            "changelog": [
+                "Add clips for 2B, 2C, 3A, 3B, 3C, 4C, 5A, 5C, 6B, 6C, 7C, 9B, 10A, 10B, 10C",
+                "Pull latest OOL",
+                "Fix clip item names for split interactables",
+                "Fixed death counter where escape-required characters were present in slot name",
+                "Fixed playlist button being visible when no videos available",
+                "Add setting to hide cleared locations (thanks palex for the idea)",
+                "Add settings to toggle visibility of specific levels",
+                "Add accessibility to hints view",
+                "Add hair settings to slot data",
+                "Fix trap expiration action not loading into slot data",
+                "Updated explain to use single click secondary item on location tooltip"
+            ]
+        },
+        {
             "package_version": "2.1.2",
             "download_url": "https://github.com/Zeeveez/CelesteOpenWorldPoptracker/archive/refs/tags/v2.1.2.zip",
             "sha256": "852E50BFFE9C9A6AB608CCF44C9729F942F692234F6FE6EC6A7B59A3A3605C49",
