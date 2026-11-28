@@ -2188,6 +2188,10 @@ LOCATION_ACCESS_LOGIC = {
 			{ 'logic_difficulty_vanilla', 'split_interactables_per_side', 'any_dash_u_ur' }
 		} },
 		{ "Forsaken City A - Room 9 Strawberry", {
+			{ 'custom_red', 'split_interactables_none', 'l_climb', 'ul_dash' },
+			{ 'custom_red', 'split_interactables_per_level', 'l_climb', 'ul_dash' },
+			{ 'custom_red', 'split_interactables_per_level_and_side', 'l_climb', 'ul_dash' },
+			{ 'custom_red', 'split_interactables_per_side', 'l_climb', 'ul_dash' },
 			{ 'custom_yellow', 'split_interactables_none', 'crouch', 'dr_dash', 'l_climb', 'r_dash' },
 			{ 'custom_yellow', 'split_interactables_none', 'l_climb', 'ur_dash' },
 			{ 'custom_yellow', 'split_interactables_per_level', 'crouch', 'dr_dash', 'l_climb', 'r_dash' },
@@ -5389,6 +5393,14 @@ LOCATION_ACCESS_LOGIC = {
 	["Old Site A - Room 7_bottom"] = {
 		{ "Old Site A - Room 7", { {  } } },
 		{ "Old Site A - Room 7_top", {
+			{ 'custom_green', 'split_interactables_none', 'coins', 'crouch', 'dr_dash' },
+			{ 'custom_green', 'split_interactables_none', 'coins', 'r_dash' },
+			{ 'custom_green', 'split_interactables_per_level', 'crouch', 'dr_dash', 'oldsite-coins' },
+			{ 'custom_green', 'split_interactables_per_level', 'oldsite-coins', 'r_dash' },
+			{ 'custom_green', 'split_interactables_per_level_and_side', 'crouch', 'dr_dash', 'oldsitea-coins' },
+			{ 'custom_green', 'split_interactables_per_level_and_side', 'oldsitea-coins', 'r_dash' },
+			{ 'custom_green', 'split_interactables_per_side', 'a-coins', 'crouch', 'dr_dash' },
+			{ 'custom_green', 'split_interactables_per_side', 'a-coins', 'r_dash' },
 			{ 'logic_difficulty_assist', 'split_interactables_none', 'any_dash_r_u_ul_ur', 'coins' },
 			{ 'logic_difficulty_assist', 'split_interactables_none', 'coins', 'l_climb', 'l_dash', 'r_climb' },
 			{ 'logic_difficulty_assist', 'split_interactables_per_level', 'any_dash_r_u_ul_ur', 'oldsite-coins' },
@@ -5634,6 +5646,10 @@ LOCATION_ACCESS_LOGIC = {
 	["Old Site A - Room 10_top"] = {
 		{ "Old Site A - Room 10", { {  } } },
 		{ "Old Site A - Room 10 Strawberry", {
+			{ 'custom_green', 'split_interactables_none', 'dream_blocks', 'l_dash', 'r_climb' },
+			{ 'custom_green', 'split_interactables_per_level', 'l_dash', 'oldsite-dream_blocks', 'r_climb' },
+			{ 'custom_green', 'split_interactables_per_level_and_side', 'l_dash', 'oldsitea-dream_blocks', 'r_climb' },
+			{ 'custom_green', 'split_interactables_per_side', 'a-dream_blocks', 'l_dash', 'r_climb' },
 			{ 'logic_difficulty_assist', 'split_interactables_none', 'any_dash_r_u_ur', 'dream_blocks', 'l_dash' },
 			{ 'logic_difficulty_assist', 'split_interactables_none', 'crouch', 'dream_blocks', 'l_dash' },
 			{ 'logic_difficulty_assist', 'split_interactables_none', 'dream_blocks', 'l_dash', 'r_climb' },
@@ -12034,6 +12050,10 @@ LOCATION_ACCESS_LOGIC = {
 	["Golden Ridge A - Room a-04_west"] = {
 		{ "Golden Ridge A - Room a-04", { {  } } },
 		{ "Golden Ridge A - Room a-04_east", {
+			{ 'custom_green', 'split_interactables_none', 'r_dash', 'ur_dash' },
+			{ 'custom_green', 'split_interactables_per_level', 'r_dash', 'ur_dash' },
+			{ 'custom_green', 'split_interactables_per_level_and_side', 'r_dash', 'ur_dash' },
+			{ 'custom_green', 'split_interactables_per_side', 'r_dash', 'ur_dash' },
 			{ 'logic_difficulty_assist', 'split_interactables_none', 'any_dash_l_r_u_ul_ur' },
 			{ 'logic_difficulty_assist', 'split_interactables_none', 'blue_clouds' },
 			{ 'logic_difficulty_assist', 'split_interactables_none', 'l_climb' },
@@ -12189,6 +12209,10 @@ LOCATION_ACCESS_LOGIC = {
 	["Golden Ridge A - Room a-06_west"] = {
 		{ "Golden Ridge A - Room a-06", { {  } } },
 		{ "Golden Ridge A - Room a-06 Strawberry", {
+			{ 'custom_yellow', 'split_interactables_none', 'l_climb', 'u_dash' },
+			{ 'custom_yellow', 'split_interactables_per_level', 'l_climb', 'u_dash' },
+			{ 'custom_yellow', 'split_interactables_per_level_and_side', 'l_climb', 'u_dash' },
+			{ 'custom_yellow', 'split_interactables_per_side', 'l_climb', 'u_dash' },
 			{ 'logic_difficulty_assist' },
 			{ 'logic_difficulty_developer', 'split_interactables_none', 'any_dash_l_ul' },
 			{ 'logic_difficulty_developer', 'split_interactables_per_level', 'any_dash_l_ul' },
@@ -14319,6 +14343,10 @@ LOCATION_ACCESS_LOGIC = {
 	["Golden Ridge A - Room d-02_west"] = {
 		{ "Golden Ridge A - Room d-02", { {  } } },
 		{ "Golden Ridge A - Room d-02_east", {
+			{ 'custom_green', 'split_interactables_none', 'coins', 'moving_platforms', 'pink_clouds', 'r_climb', 'r_dash' },
+			{ 'custom_green', 'split_interactables_per_level', 'goldenridge-coins', 'goldenridge-moving_platforms', 'goldenridge-pink_clouds', 'r_climb', 'r_dash' },
+			{ 'custom_green', 'split_interactables_per_level_and_side', 'goldenridgea-coins', 'goldenridgea-moving_platforms', 'goldenridgea-pink_clouds', 'r_climb', 'r_dash' },
+			{ 'custom_green', 'split_interactables_per_side', 'a-coins', 'a-moving_platforms', 'a-pink_clouds', 'r_climb', 'r_dash' },
 			{ 'logic_difficulty_assist', 'split_interactables_none', 'any_dash_r_ur', 'coins' },
 			{ 'logic_difficulty_assist', 'split_interactables_none', 'blue_boosters', 'coins', 'pink_clouds', 'r_climb' },
 			{ 'logic_difficulty_assist', 'split_interactables_per_level', 'any_dash_r_ur', 'goldenridge-coins' },
@@ -14910,6 +14938,10 @@ LOCATION_ACCESS_LOGIC = {
 		{ "Golden Ridge B - Stepping Stones", { {  } } },
 		{ "Golden Ridge B - Room b-00", { {  } } },
 		{ "Golden Ridge B - Room b-00_east", {
+			{ 'custom_green', 'split_interactables_none', 'r_climb', 'r_dash' },
+			{ 'custom_green', 'split_interactables_per_level', 'r_climb', 'r_dash' },
+			{ 'custom_green', 'split_interactables_per_level_and_side', 'r_climb', 'r_dash' },
+			{ 'custom_green', 'split_interactables_per_side', 'r_climb', 'r_dash' },
 			{ 'logic_difficulty_assist', 'split_interactables_none', 'any_dash_r_ur' },
 			{ 'logic_difficulty_assist', 'split_interactables_per_level', 'any_dash_r_ur' },
 			{ 'logic_difficulty_assist', 'split_interactables_per_level_and_side', 'any_dash_r_ur' },
@@ -17731,6 +17763,10 @@ LOCATION_ACCESS_LOGIC = {
 	["Mirror Temple A - Room b-04_east"] = {
 		{ "Mirror Temple A - Room b-04", { {  } } },
 		{ "Mirror Temple A - Depths Key", {
+			{ 'custom_green', 'split_interactables_none', 'l_climb' },
+			{ 'custom_green', 'split_interactables_per_level', 'l_climb' },
+			{ 'custom_green', 'split_interactables_per_level_and_side', 'l_climb' },
+			{ 'custom_green', 'split_interactables_per_side', 'l_climb' },
 			{ 'logic_difficulty_assist' },
 			{ 'logic_difficulty_developer', 'split_interactables_none', 'l_dash' },
 			{ 'logic_difficulty_developer', 'split_interactables_per_level', 'l_dash' },
@@ -21145,6 +21181,12 @@ LOCATION_ACCESS_LOGIC = {
 			{ 'logic_difficulty_vanilla' }
 		} },
 		{ "Mirror Temple B - Room b-05_north", { {  } } },
+		{ "Mirror Temple B - Room b-02_north", {
+			{ 'custom_green', 'split_interactables_none', 'crouch', 'l_climb', 'ur_dash' },
+			{ 'custom_green', 'split_interactables_per_level', 'crouch', 'l_climb', 'ur_dash' },
+			{ 'custom_green', 'split_interactables_per_level_and_side', 'crouch', 'l_climb', 'ur_dash' },
+			{ 'custom_green', 'split_interactables_per_side', 'crouch', 'l_climb', 'ur_dash' }
+		} },
 	},
 	["Mirror Temple B - Room b-02_north-east"] = {
 		{ "Mirror Temple B - Room b-02", { {  } } },
@@ -21154,6 +21196,12 @@ LOCATION_ACCESS_LOGIC = {
 			{ 'logic_difficulty_vanilla' }
 		} },
 		{ "Mirror Temple B - Room b-03_west", { {  } } },
+		{ "Mirror Temple B - Room b-02_north", {
+			{ 'custom_green', 'split_interactables_none', 'crouch', 'r_climb', 'ul_dash' },
+			{ 'custom_green', 'split_interactables_per_level', 'crouch', 'r_climb', 'ul_dash' },
+			{ 'custom_green', 'split_interactables_per_level_and_side', 'crouch', 'r_climb', 'ul_dash' },
+			{ 'custom_green', 'split_interactables_per_side', 'crouch', 'r_climb', 'ul_dash' }
+		} },
 	},
 	["Mirror Temple B - Room b-02_north"] = {
 		{ "Mirror Temple B - Room b-02", { {  } } },
@@ -25577,6 +25625,14 @@ LOCATION_ACCESS_LOGIC = {
 	["Reflection B - Room b-08_top"] = {
 		{ "Reflection B - Room b-08", { {  } } },
 		{ "Reflection B - Room b-08_bottom", {
+			{ 'custom_red', 'split_interactables_none', 'dash_refills', 'l_dash', 'r_dash' },
+			{ 'custom_red', 'split_interactables_none', 'dash_refills', 'l_dash', 'ur_dash' },
+			{ 'custom_red', 'split_interactables_per_level', 'l_dash', 'r_dash', 'reflection-dash_refills' },
+			{ 'custom_red', 'split_interactables_per_level', 'l_dash', 'reflection-dash_refills', 'ur_dash' },
+			{ 'custom_red', 'split_interactables_per_level_and_side', 'l_dash', 'r_dash', 'reflectionb-dash_refills' },
+			{ 'custom_red', 'split_interactables_per_level_and_side', 'l_dash', 'reflectionb-dash_refills', 'ur_dash' },
+			{ 'custom_red', 'split_interactables_per_side', 'b-dash_refills', 'l_dash', 'r_dash' },
+			{ 'custom_red', 'split_interactables_per_side', 'b-dash_refills', 'l_dash', 'ur_dash' },
 			{ 'logic_difficulty_assist' },
 			{ 'logic_difficulty_developer', 'split_interactables_none', 'dash_refills', 'l_dash', 'r_dash', 'ul_dash', 'ur_dash' },
 			{ 'logic_difficulty_developer', 'split_interactables_per_level', 'l_dash', 'r_dash', 'reflection-dash_refills', 'ul_dash', 'ur_dash' },
@@ -29060,6 +29116,10 @@ LOCATION_ACCESS_LOGIC = {
 	["The Summit A - Room d-01b_west"] = {
 		{ "The Summit A - Room d-01b", { {  } } },
 		{ "The Summit A - Room d-01b_east", {
+			{ 'custom_yellow', 'split_interactables_none' },
+			{ 'custom_yellow', 'split_interactables_per_level' },
+			{ 'custom_yellow', 'split_interactables_per_level_and_side' },
+			{ 'custom_yellow', 'split_interactables_per_side' },
 			{ 'logic_difficulty_assist', 'split_interactables_none', 'any_dash_r_u_ul_ur' },
 			{ 'logic_difficulty_assist', 'split_interactables_none', 'r_climb', 'ul_dash' },
 			{ 'logic_difficulty_assist', 'split_interactables_per_level', 'any_dash_r_u_ul_ur' },
@@ -30796,6 +30856,10 @@ LOCATION_ACCESS_LOGIC = {
 			{ 'logic_difficulty_vanilla', 'split_interactables_per_side', 'u_dash', 'ul_dash' }
 		} },
 		{ "The Summit A - Room e-08_east", {
+			{ 'custom_yellow', 'split_interactables_none', 'r_climb' },
+			{ 'custom_yellow', 'split_interactables_per_level', 'r_climb' },
+			{ 'custom_yellow', 'split_interactables_per_level_and_side', 'r_climb' },
+			{ 'custom_yellow', 'split_interactables_per_side', 'r_climb' },
 			{ 'logic_difficulty_assist' },
 			{ 'logic_difficulty_developer', 'split_interactables_none', 'any_dash_r_ur', 'blue_clouds' },
 			{ 'logic_difficulty_developer', 'split_interactables_per_level', 'any_dash_r_ur', 'thesummit-blue_clouds' },
@@ -42520,6 +42584,14 @@ LOCATION_ACCESS_LOGIC = {
 			{ 'custom_green', 'split_interactables_per_level', 'crouch', 'dl_dash' },
 			{ 'custom_green', 'split_interactables_per_level_and_side', 'crouch', 'dl_dash' },
 			{ 'custom_green', 'split_interactables_per_side', 'crouch', 'dl_dash' }
+		} },
+	},
+	["Reflection A - Room 4_south"] = {
+		{ "Reflection A - Room 4_north-west", {
+			{ 'custom_yellow', 'split_interactables_none', 'crouch' },
+			{ 'custom_yellow', 'split_interactables_per_level', 'crouch' },
+			{ 'custom_yellow', 'split_interactables_per_level_and_side', 'crouch' },
+			{ 'custom_yellow', 'split_interactables_per_side', 'crouch' }
 		} },
 	},
 }

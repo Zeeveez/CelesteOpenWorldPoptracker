@@ -9567,6 +9567,24 @@
                                                                                 "item_size": "3,3",
                                                                                 "rows": [
                                                                                     [
+                                                                                        "custom_red-icon",
+                                                                                        "l_climb-icon",
+                                                                                        "ul_dash-icon"
+                                                                                    ]
+                                                                                ]
+                                                                            }
+                                                                        },
+                                                                        {
+                                                                            "type": "group",
+                                                                            "background": "#00000000",
+                                                                            "header": "west -> Strawberry",
+                                                                            "content": {
+                                                                                "type": "itemgrid",
+                                                                                "h_alignment": "left",
+                                                                                "item_margin": "1,1",
+                                                                                "item_size": "3,3",
+                                                                                "rows": [
+                                                                                    [
                                                                                         "custom_yellow-icon",
                                                                                         "crouch-icon",
                                                                                         "dr_dash-icon",
@@ -9663,7 +9681,15 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        },
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            },
+                                                            {
+                                                                "title": "Page 3",
+                                                                "content": {
+                                                                    "type": "array",
+                                                                    "content": [
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -9680,15 +9706,7 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        }
-                                                                    ]
-                                                                }
-                                                            },
-                                                            {
-                                                                "title": "Page 3",
-                                                                "content": {
-                                                                    "type": "array",
-                                                                    "content": [
+                                                                        },
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -24357,6 +24375,43 @@
                                                                                 "item_size": "3,3",
                                                                                 "rows": [
                                                                                     [
+                                                                                        "custom_green-icon",
+                                                                                        "coins-icon",
+                                                                                        "crouch-icon",
+                                                                                        "dr_dash-icon"
+                                                                                    ]
+                                                                                ]
+                                                                            }
+                                                                        },
+                                                                        {
+                                                                            "type": "group",
+                                                                            "background": "#00000000",
+                                                                            "header": "bottom -> top",
+                                                                            "content": {
+                                                                                "type": "itemgrid",
+                                                                                "h_alignment": "left",
+                                                                                "item_margin": "1,1",
+                                                                                "item_size": "3,3",
+                                                                                "rows": [
+                                                                                    [
+                                                                                        "custom_green-icon",
+                                                                                        "coins-icon",
+                                                                                        "r_dash-icon"
+                                                                                    ]
+                                                                                ]
+                                                                            }
+                                                                        },
+                                                                        {
+                                                                            "type": "group",
+                                                                            "background": "#00000000",
+                                                                            "header": "bottom -> top",
+                                                                            "content": {
+                                                                                "type": "itemgrid",
+                                                                                "h_alignment": "left",
+                                                                                "item_margin": "1,1",
+                                                                                "item_size": "3,3",
+                                                                                "rows": [
+                                                                                    [
                                                                                         "logic_difficulty_assist-icon",
                                                                                         "any_dash_r_u_ul_ur-icon",
                                                                                         "coins-icon"
@@ -24464,7 +24519,15 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        },
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            },
+                                                            {
+                                                                "title": "Page 2",
+                                                                "content": {
+                                                                    "type": "array",
+                                                                    "content": [
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -25497,6 +25560,25 @@
                                                                                 "item_size": "3,3",
                                                                                 "rows": [
                                                                                     [
+                                                                                        "custom_green-icon",
+                                                                                        "dream_blocks-icon",
+                                                                                        "l_dash-icon",
+                                                                                        "r_climb-icon"
+                                                                                    ]
+                                                                                ]
+                                                                            }
+                                                                        },
+                                                                        {
+                                                                            "type": "group",
+                                                                            "background": "#00000000",
+                                                                            "header": "top -> Strawberry",
+                                                                            "content": {
+                                                                                "type": "itemgrid",
+                                                                                "h_alignment": "left",
+                                                                                "item_margin": "1,1",
+                                                                                "item_size": "3,3",
+                                                                                "rows": [
+                                                                                    [
                                                                                         "logic_difficulty_assist-icon",
                                                                                         "any_dash_r_u_ur-icon",
                                                                                         "dream_blocks-icon",
@@ -25618,7 +25700,15 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        },
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            },
+                                                            {
+                                                                "title": "Page 2",
+                                                                "content": {
+                                                                    "type": "array",
+                                                                    "content": [
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -25639,15 +25729,7 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        }
-                                                                    ]
-                                                                }
-                                                            },
-                                                            {
-                                                                "title": "Page 2",
-                                                                "content": {
-                                                                    "type": "array",
-                                                                    "content": [
+                                                                        },
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -55496,6 +55578,24 @@
                                                                                 "item_size": "3,3",
                                                                                 "rows": [
                                                                                     [
+                                                                                        "custom_green-icon",
+                                                                                        "r_dash-icon",
+                                                                                        "ur_dash-icon"
+                                                                                    ]
+                                                                                ]
+                                                                            }
+                                                                        },
+                                                                        {
+                                                                            "type": "group",
+                                                                            "background": "#00000000",
+                                                                            "header": "west -> east",
+                                                                            "content": {
+                                                                                "type": "itemgrid",
+                                                                                "h_alignment": "left",
+                                                                                "item_margin": "1,1",
+                                                                                "item_size": "3,3",
+                                                                                "rows": [
+                                                                                    [
                                                                                         "logic_difficulty_assist-icon",
                                                                                         "any_dash_l_r_u_ul_ur-icon"
                                                                                     ]
@@ -55518,7 +55618,15 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        },
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            },
+                                                            {
+                                                                "title": "Page 3",
+                                                                "content": {
+                                                                    "type": "array",
+                                                                    "content": [
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -55535,15 +55643,7 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        }
-                                                                    ]
-                                                                }
-                                                            },
-                                                            {
-                                                                "title": "Page 3",
-                                                                "content": {
-                                                                    "type": "array",
-                                                                    "content": [
+                                                                        },
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -55675,7 +55775,15 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        },
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            },
+                                                            {
+                                                                "title": "Page 4",
+                                                                "content": {
+                                                                    "type": "array",
+                                                                    "content": [
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -55978,6 +56086,24 @@
                                                                                 "item_size": "3,3",
                                                                                 "rows": [
                                                                                     [
+                                                                                        "custom_yellow-icon",
+                                                                                        "l_climb-icon",
+                                                                                        "u_dash-icon"
+                                                                                    ]
+                                                                                ]
+                                                                            }
+                                                                        },
+                                                                        {
+                                                                            "type": "group",
+                                                                            "background": "#00000000",
+                                                                            "header": "west -> Strawberry",
+                                                                            "content": {
+                                                                                "type": "itemgrid",
+                                                                                "h_alignment": "left",
+                                                                                "item_margin": "1,1",
+                                                                                "item_size": "3,3",
+                                                                                "rows": [
+                                                                                    [
                                                                                         "logic_difficulty_assist-icon"
                                                                                     ]
                                                                                 ]
@@ -56016,7 +56142,15 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        },
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            },
+                                                            {
+                                                                "title": "Page 2",
+                                                                "content": {
+                                                                    "type": "array",
+                                                                    "content": [
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -56032,15 +56166,7 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        }
-                                                                    ]
-                                                                }
-                                                            },
-                                                            {
-                                                                "title": "Page 2",
-                                                                "content": {
-                                                                    "type": "array",
-                                                                    "content": [
+                                                                        },
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -65692,6 +65818,27 @@
                                                                                 "item_size": "3,3",
                                                                                 "rows": [
                                                                                     [
+                                                                                        "custom_green-icon",
+                                                                                        "coins-icon",
+                                                                                        "moving_platforms-icon",
+                                                                                        "pink_clouds-icon",
+                                                                                        "r_climb-icon",
+                                                                                        "r_dash-icon"
+                                                                                    ]
+                                                                                ]
+                                                                            }
+                                                                        },
+                                                                        {
+                                                                            "type": "group",
+                                                                            "background": "#00000000",
+                                                                            "header": "west -> east",
+                                                                            "content": {
+                                                                                "type": "itemgrid",
+                                                                                "h_alignment": "left",
+                                                                                "item_margin": "1,1",
+                                                                                "item_size": "3,3",
+                                                                                "rows": [
+                                                                                    [
                                                                                         "logic_difficulty_assist-icon",
                                                                                         "any_dash_r_ur-icon",
                                                                                         "coins-icon"
@@ -68247,6 +68394,24 @@
                                                                                 "rows": [
                                                                                     [
                                                                                         "logic_difficulty_vanilla-icon"
+                                                                                    ]
+                                                                                ]
+                                                                            }
+                                                                        },
+                                                                        {
+                                                                            "type": "group",
+                                                                            "background": "#00000000",
+                                                                            "header": "west -> east",
+                                                                            "content": {
+                                                                                "type": "itemgrid",
+                                                                                "h_alignment": "left",
+                                                                                "item_margin": "1,1",
+                                                                                "item_size": "3,3",
+                                                                                "rows": [
+                                                                                    [
+                                                                                        "custom_green-icon",
+                                                                                        "r_climb-icon",
+                                                                                        "r_dash-icon"
                                                                                     ]
                                                                                 ]
                                                                             }
@@ -81455,6 +81620,23 @@
                                                                                 "item_size": "3,3",
                                                                                 "rows": [
                                                                                     [
+                                                                                        "custom_green-icon",
+                                                                                        "l_climb-icon"
+                                                                                    ]
+                                                                                ]
+                                                                            }
+                                                                        },
+                                                                        {
+                                                                            "type": "group",
+                                                                            "background": "#00000000",
+                                                                            "header": "east -> Depths Key",
+                                                                            "content": {
+                                                                                "type": "itemgrid",
+                                                                                "h_alignment": "left",
+                                                                                "item_margin": "1,1",
+                                                                                "item_size": "3,3",
+                                                                                "rows": [
+                                                                                    [
                                                                                         "logic_difficulty_assist-icon"
                                                                                     ]
                                                                                 ]
@@ -81559,23 +81741,6 @@
                                                                                         "logic_difficulty_vanilla-icon",
                                                                                         "crouch-icon",
                                                                                         "dl_dash-icon"
-                                                                                    ]
-                                                                                ]
-                                                                            }
-                                                                        },
-                                                                        {
-                                                                            "type": "group",
-                                                                            "background": "#00000000",
-                                                                            "header": "east -> south",
-                                                                            "content": {
-                                                                                "type": "itemgrid",
-                                                                                "h_alignment": "left",
-                                                                                "item_margin": "1,1",
-                                                                                "item_size": "3,3",
-                                                                                "rows": [
-                                                                                    [
-                                                                                        "logic_difficulty_vanilla-icon",
-                                                                                        "l_dash-icon"
                                                                                     ]
                                                                                 ]
                                                                             }
@@ -81588,6 +81753,23 @@
                                                                 "content": {
                                                                     "type": "array",
                                                                     "content": [
+                                                                        {
+                                                                            "type": "group",
+                                                                            "background": "#00000000",
+                                                                            "header": "east -> south",
+                                                                            "content": {
+                                                                                "type": "itemgrid",
+                                                                                "h_alignment": "left",
+                                                                                "item_margin": "1,1",
+                                                                                "item_size": "3,3",
+                                                                                "rows": [
+                                                                                    [
+                                                                                        "logic_difficulty_vanilla-icon",
+                                                                                        "l_dash-icon"
+                                                                                    ]
+                                                                                ]
+                                                                            }
+                                                                        },
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -81704,7 +81886,15 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        },
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            },
+                                                            {
+                                                                "title": "Page 3",
+                                                                "content": {
+                                                                    "type": "array",
+                                                                    "content": [
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -81720,15 +81910,7 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        }
-                                                                    ]
-                                                                }
-                                                            },
-                                                            {
-                                                                "title": "Page 3",
-                                                                "content": {
-                                                                    "type": "array",
-                                                                    "content": [
+                                                                        },
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -96732,6 +96914,25 @@
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
+                                                                            "header": "north-east -> north",
+                                                                            "content": {
+                                                                                "type": "itemgrid",
+                                                                                "h_alignment": "left",
+                                                                                "item_margin": "1,1",
+                                                                                "item_size": "3,3",
+                                                                                "rows": [
+                                                                                    [
+                                                                                        "custom_green-icon",
+                                                                                        "crouch-icon",
+                                                                                        "r_climb-icon",
+                                                                                        "ul_dash-icon"
+                                                                                    ]
+                                                                                ]
+                                                                            }
+                                                                        },
+                                                                        {
+                                                                            "type": "group",
+                                                                            "background": "#00000000",
                                                                             "header": "north-west -> center",
                                                                             "content": {
                                                                                 "type": "itemgrid",
@@ -96780,6 +96981,33 @@
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
+                                                                            "header": "north-west -> north",
+                                                                            "content": {
+                                                                                "type": "itemgrid",
+                                                                                "h_alignment": "left",
+                                                                                "item_margin": "1,1",
+                                                                                "item_size": "3,3",
+                                                                                "rows": [
+                                                                                    [
+                                                                                        "custom_green-icon",
+                                                                                        "crouch-icon",
+                                                                                        "l_climb-icon",
+                                                                                        "ur_dash-icon"
+                                                                                    ]
+                                                                                ]
+                                                                            }
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            },
+                                                            {
+                                                                "title": "Page 4",
+                                                                "content": {
+                                                                    "type": "array",
+                                                                    "content": [
+                                                                        {
+                                                                            "type": "group",
+                                                                            "background": "#00000000",
                                                                             "header": "south -> center",
                                                                             "content": {
                                                                                 "type": "itemgrid",
@@ -96808,15 +97036,7 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        }
-                                                                    ]
-                                                                }
-                                                            },
-                                                            {
-                                                                "title": "Page 4",
-                                                                "content": {
-                                                                    "type": "array",
-                                                                    "content": [
+                                                                        },
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -96913,7 +97133,15 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        },
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            },
+                                                            {
+                                                                "title": "Page 5",
+                                                                "content": {
+                                                                    "type": "array",
+                                                                    "content": [
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -96945,15 +97173,7 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        }
-                                                                    ]
-                                                                }
-                                                            },
-                                                            {
-                                                                "title": "Page 5",
-                                                                "content": {
-                                                                    "type": "array",
-                                                                    "content": [
+                                                                        },
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -113881,6 +114101,43 @@
                                                         ]
                                                     }
                                                 }
+                                            },
+                                            {
+                                                "title": "4",
+                                                "content": {
+                                                    "type": "dock",
+                                                    "content": {
+                                                        "dock": "top",
+                                                        "type": "tabbed",
+                                                        "tabs": [
+                                                            {
+                                                                "title": "Page 1",
+                                                                "content": {
+                                                                    "type": "array",
+                                                                    "content": [
+                                                                        {
+                                                                            "type": "group",
+                                                                            "background": "#00000000",
+                                                                            "header": "south -> north-west",
+                                                                            "content": {
+                                                                                "type": "itemgrid",
+                                                                                "h_alignment": "left",
+                                                                                "item_margin": "1,1",
+                                                                                "item_size": "3,3",
+                                                                                "rows": [
+                                                                                    [
+                                                                                        "custom_yellow-icon",
+                                                                                        "crouch-icon"
+                                                                                    ]
+                                                                                ]
+                                                                            }
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            }
+                                                        ]
+                                                    }
+                                                }
                                             }
                                         ]
                                     }
@@ -116240,6 +116497,44 @@
                                                                                     [
                                                                                         "logic_difficulty_assist-icon",
                                                                                         "l_climb-icon"
+                                                                                    ]
+                                                                                ]
+                                                                            }
+                                                                        },
+                                                                        {
+                                                                            "type": "group",
+                                                                            "background": "#00000000",
+                                                                            "header": "top -> bottom",
+                                                                            "content": {
+                                                                                "type": "itemgrid",
+                                                                                "h_alignment": "left",
+                                                                                "item_margin": "1,1",
+                                                                                "item_size": "3,3",
+                                                                                "rows": [
+                                                                                    [
+                                                                                        "custom_red-icon",
+                                                                                        "dash_refills-icon",
+                                                                                        "l_dash-icon",
+                                                                                        "r_dash-icon"
+                                                                                    ]
+                                                                                ]
+                                                                            }
+                                                                        },
+                                                                        {
+                                                                            "type": "group",
+                                                                            "background": "#00000000",
+                                                                            "header": "top -> bottom",
+                                                                            "content": {
+                                                                                "type": "itemgrid",
+                                                                                "h_alignment": "left",
+                                                                                "item_margin": "1,1",
+                                                                                "item_size": "3,3",
+                                                                                "rows": [
+                                                                                    [
+                                                                                        "custom_red-icon",
+                                                                                        "dash_refills-icon",
+                                                                                        "l_dash-icon",
+                                                                                        "ur_dash-icon"
                                                                                     ]
                                                                                 ]
                                                                             }
@@ -132056,6 +132351,22 @@
                                                                                 "item_size": "3,3",
                                                                                 "rows": [
                                                                                     [
+                                                                                        "custom_yellow-icon"
+                                                                                    ]
+                                                                                ]
+                                                                            }
+                                                                        },
+                                                                        {
+                                                                            "type": "group",
+                                                                            "background": "#00000000",
+                                                                            "header": "west -> east",
+                                                                            "content": {
+                                                                                "type": "itemgrid",
+                                                                                "h_alignment": "left",
+                                                                                "item_margin": "1,1",
+                                                                                "item_size": "3,3",
+                                                                                "rows": [
+                                                                                    [
                                                                                         "logic_difficulty_assist-icon",
                                                                                         "any_dash_r_u_ul_ur-icon"
                                                                                     ]
@@ -132079,7 +132390,15 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        },
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            },
+                                                            {
+                                                                "title": "Page 3",
+                                                                "content": {
+                                                                    "type": "array",
+                                                                    "content": [
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -132096,15 +132415,7 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        }
-                                                                    ]
-                                                                }
-                                                            },
-                                                            {
-                                                                "title": "Page 3",
-                                                                "content": {
-                                                                    "type": "array",
-                                                                    "content": [
+                                                                        },
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -139630,11 +139941,36 @@
                                                                                 "item_size": "3,3",
                                                                                 "rows": [
                                                                                     [
-                                                                                        "logic_difficulty_assist-icon"
+                                                                                        "custom_yellow-icon",
+                                                                                        "r_climb-icon"
                                                                                     ]
                                                                                 ]
                                                                             }
                                                                         },
+                                                                        {
+                                                                            "type": "group",
+                                                                            "background": "#00000000",
+                                                                            "header": "south -> east",
+                                                                            "content": {
+                                                                                "type": "itemgrid",
+                                                                                "h_alignment": "left",
+                                                                                "item_margin": "1,1",
+                                                                                "item_size": "3,3",
+                                                                                "rows": [
+                                                                                    [
+                                                                                        "logic_difficulty_assist-icon"
+                                                                                    ]
+                                                                                ]
+                                                                            }
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            },
+                                                            {
+                                                                "title": "Page 2",
+                                                                "content": {
+                                                                    "type": "array",
+                                                                    "content": [
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -139652,15 +139988,7 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        }
-                                                                    ]
-                                                                }
-                                                            },
-                                                            {
-                                                                "title": "Page 2",
-                                                                "content": {
-                                                                    "type": "array",
-                                                                    "content": [
+                                                                        },
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -139782,7 +140110,15 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        },
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            },
+                                                            {
+                                                                "title": "Page 3",
+                                                                "content": {
+                                                                    "type": "array",
+                                                                    "content": [
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",
@@ -139800,15 +140136,7 @@
                                                                                     ]
                                                                                 ]
                                                                             }
-                                                                        }
-                                                                    ]
-                                                                }
-                                                            },
-                                                            {
-                                                                "title": "Page 3",
-                                                                "content": {
-                                                                    "type": "array",
-                                                                    "content": [
+                                                                        },
                                                                         {
                                                                             "type": "group",
                                                                             "background": "#00000000",

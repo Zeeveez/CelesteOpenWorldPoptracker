@@ -291,6 +291,10 @@ VIDEO_LINKS = {
 			{ 4, { 'custom_yellow', 'split_interactables_per_level_and_side', 'l_climb', 'ur_dash' }, 'https://www.youtube.com/watch?v=VwkewbVH5b0' },
 			{ 4, { 'custom_yellow', 'split_interactables_per_side', 'crouch', 'dr_dash', 'l_climb', 'r_dash' }, 'https://www.youtube.com/watch?v=OYbE0S1yzgU' },
 			{ 4, { 'custom_yellow', 'split_interactables_per_side', 'l_climb', 'ur_dash' }, 'https://www.youtube.com/watch?v=VwkewbVH5b0' },
+			{ 5, { 'custom_red', 'split_interactables_none', 'l_climb', 'ul_dash' }, 'https://www.youtube.com/watch?v=Bo0KQL4fUeQ' },
+			{ 5, { 'custom_red', 'split_interactables_per_level', 'l_climb', 'ul_dash' }, 'https://www.youtube.com/watch?v=Bo0KQL4fUeQ' },
+			{ 5, { 'custom_red', 'split_interactables_per_level_and_side', 'l_climb', 'ul_dash' }, 'https://www.youtube.com/watch?v=Bo0KQL4fUeQ' },
+			{ 5, { 'custom_red', 'split_interactables_per_side', 'l_climb', 'ul_dash' }, 'https://www.youtube.com/watch?v=Bo0KQL4fUeQ' },
 		},
 		["Forsaken City A - Room 9_east"] = {
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'any_dash_u_ur' }, 'https://www.youtube.com/watch?v=of6xl_bq6X4' },
@@ -2479,6 +2483,14 @@ VIDEO_LINKS = {
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'a-coins', 'crouch', 'dl_dash', 'ul_dash' }, 'https://www.youtube.com/watch?v=J6vWz7BW63o' },
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'a-coins', 'r_climb', 'u_dash' }, 'https://www.youtube.com/watch?v=np2eEad-61Y' },
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'a-coins', 'r_climb', 'ul_dash' }, 'https://www.youtube.com/watch?v=LSQTOJY4Vw0' },
+			{ 3, { 'custom_green', 'split_interactables_none', 'coins', 'crouch', 'dr_dash' }, 'https://www.youtube.com/watch?v=p8sA_y1IFrk' },
+			{ 3, { 'custom_green', 'split_interactables_none', 'coins', 'r_dash' }, 'https://www.youtube.com/watch?v=vn-P72JdAZE' },
+			{ 3, { 'custom_green', 'split_interactables_per_level', 'crouch', 'dr_dash', 'oldsite-coins' }, 'https://www.youtube.com/watch?v=p8sA_y1IFrk' },
+			{ 3, { 'custom_green', 'split_interactables_per_level', 'oldsite-coins', 'r_dash' }, 'https://www.youtube.com/watch?v=vn-P72JdAZE' },
+			{ 3, { 'custom_green', 'split_interactables_per_level_and_side', 'crouch', 'dr_dash', 'oldsitea-coins' }, 'https://www.youtube.com/watch?v=p8sA_y1IFrk' },
+			{ 3, { 'custom_green', 'split_interactables_per_level_and_side', 'oldsitea-coins', 'r_dash' }, 'https://www.youtube.com/watch?v=vn-P72JdAZE' },
+			{ 3, { 'custom_green', 'split_interactables_per_side', 'a-coins', 'crouch', 'dr_dash' }, 'https://www.youtube.com/watch?v=p8sA_y1IFrk' },
+			{ 3, { 'custom_green', 'split_interactables_per_side', 'a-coins', 'r_dash' }, 'https://www.youtube.com/watch?v=vn-P72JdAZE' },
 		},
 	},
 	["Old Site A - Room 8_bottom"] = {
@@ -2611,6 +2623,10 @@ VIDEO_LINKS = {
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'crouch', 'l_dash', 'oldsitea-dream_blocks' }, 'https://www.youtube.com/watch?v=eWCYbSbpJlo' },
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'a-dream_blocks', 'any_dash_dr_r_ur', 'l_dash' }, 'https://www.youtube.com/watch?v=2wTLLLs5v_o' },
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'a-dream_blocks', 'crouch', 'l_dash' }, 'https://www.youtube.com/watch?v=eWCYbSbpJlo' },
+			{ 3, { 'custom_green', 'split_interactables_none', 'dream_blocks', 'l_dash', 'r_climb' }, 'https://www.youtube.com/watch?v=3hJBgTx6O5k' },
+			{ 3, { 'custom_green', 'split_interactables_per_level', 'l_dash', 'oldsite-dream_blocks', 'r_climb' }, 'https://www.youtube.com/watch?v=3hJBgTx6O5k' },
+			{ 3, { 'custom_green', 'split_interactables_per_level_and_side', 'l_dash', 'oldsitea-dream_blocks', 'r_climb' }, 'https://www.youtube.com/watch?v=3hJBgTx6O5k' },
+			{ 3, { 'custom_green', 'split_interactables_per_side', 'a-dream_blocks', 'l_dash', 'r_climb' }, 'https://www.youtube.com/watch?v=3hJBgTx6O5k' },
 		},
 		["Old Site A - Room 10_bottom"] = {
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'any_dash_dr_r_ur', 'coins', 'dream_blocks', 'l_dash' }, 'https://www.youtube.com/watch?v=Ed7STavx3zQ' },
@@ -3081,6 +3097,10 @@ VIDEO_LINKS = {
 	},
 	["Old Site B - Room 02b_west"] = {
 		["Old Site B - Room 02b_east"] = {
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'dash_refills', 'dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=yKqf97QV0YE' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'oldsite-dash_refills', 'oldsite-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=yKqf97QV0YE' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'oldsiteb-dash_refills', 'oldsiteb-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=yKqf97QV0YE' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'b-dash_refills', 'b-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=yKqf97QV0YE' },
 			{ 3, { 'custom_green', 'split_interactables_none', 'dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=y9CnAHmKoYk' },
 			{ 3, { 'custom_green', 'split_interactables_per_level', 'oldsite-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=y9CnAHmKoYk' },
 			{ 3, { 'custom_green', 'split_interactables_per_level_and_side', 'oldsiteb-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=y9CnAHmKoYk' },
@@ -3089,6 +3109,10 @@ VIDEO_LINKS = {
 	},
 	["Old Site B - Room 04_bottom"] = {
 		["Old Site B - Room 04_top"] = {
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'dash_refills', 'dr_dash', 'dream_blocks', 'l_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=nqrqCi9GaY8' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'dr_dash', 'l_dash', 'oldsite-dash_refills', 'oldsite-dream_blocks', 'u_dash' }, 'https://www.youtube.com/watch?v=nqrqCi9GaY8' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'dr_dash', 'l_dash', 'oldsiteb-dash_refills', 'oldsiteb-dream_blocks', 'u_dash' }, 'https://www.youtube.com/watch?v=nqrqCi9GaY8' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'b-dash_refills', 'b-dream_blocks', 'dr_dash', 'l_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=nqrqCi9GaY8' },
 			{ 3, { 'custom_green', 'split_interactables_none', 'dr_dash', 'dream_blocks', 'l_dash', 'u_dash', 'ur_dash' }, 'https://www.youtube.com/watch?v=TpubhlVwFJY' },
 			{ 3, { 'custom_green', 'split_interactables_per_level', 'dr_dash', 'l_dash', 'oldsite-dream_blocks', 'u_dash', 'ur_dash' }, 'https://www.youtube.com/watch?v=TpubhlVwFJY' },
 			{ 3, { 'custom_green', 'split_interactables_per_level_and_side', 'dr_dash', 'l_dash', 'oldsiteb-dream_blocks', 'u_dash', 'ur_dash' }, 'https://www.youtube.com/watch?v=TpubhlVwFJY' },
@@ -3097,6 +3121,10 @@ VIDEO_LINKS = {
 	},
 	["Old Site B - Room 07_bottom"] = {
 		["Old Site B - Room 07_top"] = {
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'any_dash_l_ul', 'coins', 'dream_blocks', 'l_climb', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=lHavfmkkt8M' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'any_dash_l_ul', 'l_climb', 'oldsite-coins', 'oldsite-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=lHavfmkkt8M' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'any_dash_l_ul', 'l_climb', 'oldsiteb-coins', 'oldsiteb-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=lHavfmkkt8M' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'any_dash_l_ul', 'b-coins', 'b-dream_blocks', 'l_climb', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=lHavfmkkt8M' },
 			{ 4, { 'custom_yellow', 'split_interactables_none', 'crouch', 'dream_blocks', 'r_dash', 'u_dash', 'ul_dash' }, 'https://www.youtube.com/watch?v=d5wylfF5QsQ' },
 			{ 4, { 'custom_yellow', 'split_interactables_per_level', 'crouch', 'oldsite-dream_blocks', 'r_dash', 'u_dash', 'ul_dash' }, 'https://www.youtube.com/watch?v=d5wylfF5QsQ' },
 			{ 4, { 'custom_yellow', 'split_interactables_per_level_and_side', 'crouch', 'oldsiteb-dream_blocks', 'r_dash', 'u_dash', 'ul_dash' }, 'https://www.youtube.com/watch?v=d5wylfF5QsQ' },
@@ -3105,6 +3133,10 @@ VIDEO_LINKS = {
 	},
 	["Old Site B - Room 08_west"] = {
 		["Old Site B - Room 08_east"] = {
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'dash_refills', 'dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=0aiGTsbhgUg' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'oldsite-dash_refills', 'oldsite-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=0aiGTsbhgUg' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'oldsiteb-dash_refills', 'oldsiteb-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=0aiGTsbhgUg' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'b-dash_refills', 'b-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=0aiGTsbhgUg' },
 			{ 4, { 'custom_yellow', 'split_interactables_none', 'dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=XuScDZo2QnY' },
 			{ 4, { 'custom_yellow', 'split_interactables_per_level', 'oldsite-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=XuScDZo2QnY' },
 			{ 4, { 'custom_yellow', 'split_interactables_per_level_and_side', 'oldsiteb-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=XuScDZo2QnY' },
@@ -3113,6 +3145,10 @@ VIDEO_LINKS = {
 	},
 	["Old Site B - Room 11_bottom"] = {
 		["Old Site B - Room 11_top"] = {
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'coins', 'dash_refills', 'dream_blocks', 'r_dash', 'ul_dash' }, 'https://www.youtube.com/watch?v=zCiFnTOM_34' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'oldsite-coins', 'oldsite-dash_refills', 'oldsite-dream_blocks', 'r_dash', 'ul_dash' }, 'https://www.youtube.com/watch?v=zCiFnTOM_34' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'oldsiteb-coins', 'oldsiteb-dash_refills', 'oldsiteb-dream_blocks', 'r_dash', 'ul_dash' }, 'https://www.youtube.com/watch?v=zCiFnTOM_34' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'b-coins', 'b-dash_refills', 'b-dream_blocks', 'r_dash', 'ul_dash' }, 'https://www.youtube.com/watch?v=zCiFnTOM_34' },
 			{ 3, { 'custom_green', 'split_interactables_none', 'crouch', 'dream_blocks', 'r_dash', 'ul_dash', 'ur_dash' }, 'https://www.youtube.com/watch?v=UR39grav4Sw' },
 			{ 3, { 'custom_green', 'split_interactables_per_level', 'crouch', 'oldsite-dream_blocks', 'r_dash', 'ul_dash', 'ur_dash' }, 'https://www.youtube.com/watch?v=UR39grav4Sw' },
 			{ 3, { 'custom_green', 'split_interactables_per_level_and_side', 'crouch', 'oldsiteb-dream_blocks', 'r_dash', 'ul_dash', 'ur_dash' }, 'https://www.youtube.com/watch?v=UR39grav4Sw' },
@@ -7215,6 +7251,10 @@ VIDEO_LINKS = {
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'crouch', 'dl_dash' }, 'https://www.youtube.com/watch?v=hQFF2M5WPUY' },
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'crouch', 'dl_dash' }, 'https://www.youtube.com/watch?v=hQFF2M5WPUY' },
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'crouch', 'dl_dash' }, 'https://www.youtube.com/watch?v=hQFF2M5WPUY' },
+			{ 3, { 'custom_green', 'split_interactables_none', 'l_climb' }, 'https://www.youtube.com/watch?v=eEeDNqjPyzU' },
+			{ 3, { 'custom_green', 'split_interactables_per_level', 'l_climb' }, 'https://www.youtube.com/watch?v=eEeDNqjPyzU' },
+			{ 3, { 'custom_green', 'split_interactables_per_level_and_side', 'l_climb' }, 'https://www.youtube.com/watch?v=eEeDNqjPyzU' },
+			{ 3, { 'custom_green', 'split_interactables_per_side', 'l_climb' }, 'https://www.youtube.com/watch?v=eEeDNqjPyzU' },
 		},
 		["Mirror Temple A - Room b-04_south"] = {
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'crouch', 'dl_dash' }, 'https://www.youtube.com/watch?v=rys07dYI-Gc' },
@@ -7835,6 +7875,14 @@ VIDEO_LINKS = {
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'l_dash', 'reflectionb-dash_refills', 'ul_dash', 'ur_dash' }, 'https://www.youtube.com/watch?v=SAWqN44SKec' },
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'b-dash_refills', 'l_dash', 'r_dash', 'ul_dash' }, 'https://www.youtube.com/watch?v=tCdxFUapYjg' },
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'b-dash_refills', 'l_dash', 'ul_dash', 'ur_dash' }, 'https://www.youtube.com/watch?v=SAWqN44SKec' },
+			{ 5, { 'custom_red', 'split_interactables_none', 'dash_refills', 'l_dash', 'r_dash' }, 'https://www.youtube.com/watch?v=qZS3JjYFVWI' },
+			{ 5, { 'custom_red', 'split_interactables_none', 'dash_refills', 'l_dash', 'ur_dash' }, 'https://www.youtube.com/watch?v=PJW1CI8edys' },
+			{ 5, { 'custom_red', 'split_interactables_per_level', 'l_dash', 'r_dash', 'reflection-dash_refills' }, 'https://www.youtube.com/watch?v=qZS3JjYFVWI' },
+			{ 5, { 'custom_red', 'split_interactables_per_level', 'l_dash', 'reflection-dash_refills', 'ur_dash' }, 'https://www.youtube.com/watch?v=PJW1CI8edys' },
+			{ 5, { 'custom_red', 'split_interactables_per_level_and_side', 'l_dash', 'r_dash', 'reflectionb-dash_refills' }, 'https://www.youtube.com/watch?v=qZS3JjYFVWI' },
+			{ 5, { 'custom_red', 'split_interactables_per_level_and_side', 'l_dash', 'reflectionb-dash_refills', 'ur_dash' }, 'https://www.youtube.com/watch?v=PJW1CI8edys' },
+			{ 5, { 'custom_red', 'split_interactables_per_side', 'b-dash_refills', 'l_dash', 'r_dash' }, 'https://www.youtube.com/watch?v=qZS3JjYFVWI' },
+			{ 5, { 'custom_red', 'split_interactables_per_side', 'b-dash_refills', 'l_dash', 'ur_dash' }, 'https://www.youtube.com/watch?v=PJW1CI8edys' },
 		},
 	},
 	["Reflection B - Room b-10_west"] = {
@@ -7963,6 +8011,158 @@ VIDEO_LINKS = {
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'reflection-blue_cassette_blocks', 'reflection-bumpers', 'u_dash' }, 'https://www.youtube.com/watch?v=NP46uIKsm9o' },
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'reflectionb-blue_cassette_blocks', 'reflectionb-bumpers', 'u_dash' }, 'https://www.youtube.com/watch?v=NP46uIKsm9o' },
 			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'b-blue_cassette_blocks', 'b-bumpers', 'u_dash' }, 'https://www.youtube.com/watch?v=NP46uIKsm9o' },
+		},
+	},
+	["Golden Ridge A - Room a-04_west"] = {
+		["Golden Ridge A - Room a-04_east"] = {
+			{ 3, { 'custom_green', 'split_interactables_none', 'r_dash', 'ur_dash' }, 'https://www.youtube.com/watch?v=MT6VeRivCmg' },
+			{ 3, { 'custom_green', 'split_interactables_per_level', 'r_dash', 'ur_dash' }, 'https://www.youtube.com/watch?v=MT6VeRivCmg' },
+			{ 3, { 'custom_green', 'split_interactables_per_level_and_side', 'r_dash', 'ur_dash' }, 'https://www.youtube.com/watch?v=MT6VeRivCmg' },
+			{ 3, { 'custom_green', 'split_interactables_per_side', 'r_dash', 'ur_dash' }, 'https://www.youtube.com/watch?v=MT6VeRivCmg' },
+		},
+	},
+	["Golden Ridge A - Room a-06_west"] = {
+		["Golden Ridge A - Room a-06 Strawberry"] = {
+			{ 4, { 'custom_yellow', 'split_interactables_none', 'l_climb', 'u_dash' }, 'https://www.youtube.com/watch?v=JZzhHzX3JSA' },
+			{ 4, { 'custom_yellow', 'split_interactables_per_level', 'l_climb', 'u_dash' }, 'https://www.youtube.com/watch?v=JZzhHzX3JSA' },
+			{ 4, { 'custom_yellow', 'split_interactables_per_level_and_side', 'l_climb', 'u_dash' }, 'https://www.youtube.com/watch?v=JZzhHzX3JSA' },
+			{ 4, { 'custom_yellow', 'split_interactables_per_side', 'l_climb', 'u_dash' }, 'https://www.youtube.com/watch?v=JZzhHzX3JSA' },
+		},
+	},
+	["Golden Ridge A - Room d-02_west"] = {
+		["Golden Ridge A - Room d-02_east"] = {
+			{ 3, { 'custom_green', 'split_interactables_none', 'coins', 'moving_platforms', 'pink_clouds', 'r_climb', 'r_dash' }, 'https://www.youtube.com/watch?v=q7Glec1tf2E' },
+			{ 3, { 'custom_green', 'split_interactables_per_level', 'goldenridge-coins', 'goldenridge-moving_platforms', 'goldenridge-pink_clouds', 'r_climb', 'r_dash' }, 'https://www.youtube.com/watch?v=q7Glec1tf2E' },
+			{ 3, { 'custom_green', 'split_interactables_per_level_and_side', 'goldenridgea-coins', 'goldenridgea-moving_platforms', 'goldenridgea-pink_clouds', 'r_climb', 'r_dash' }, 'https://www.youtube.com/watch?v=q7Glec1tf2E' },
+			{ 3, { 'custom_green', 'split_interactables_per_side', 'a-coins', 'a-moving_platforms', 'a-pink_clouds', 'r_climb', 'r_dash' }, 'https://www.youtube.com/watch?v=q7Glec1tf2E' },
+		},
+	},
+	["Mirror Temple B - Room b-02_north-east"] = {
+		["Mirror Temple B - Room b-02_north"] = {
+			{ 3, { 'custom_green', 'split_interactables_none', 'crouch', 'r_climb', 'ul_dash' }, 'https://www.youtube.com/watch?v=Sigb2FBa1jM' },
+			{ 3, { 'custom_green', 'split_interactables_per_level', 'crouch', 'r_climb', 'ul_dash' }, 'https://www.youtube.com/watch?v=Sigb2FBa1jM' },
+			{ 3, { 'custom_green', 'split_interactables_per_level_and_side', 'crouch', 'r_climb', 'ul_dash' }, 'https://www.youtube.com/watch?v=Sigb2FBa1jM' },
+			{ 3, { 'custom_green', 'split_interactables_per_side', 'crouch', 'r_climb', 'ul_dash' }, 'https://www.youtube.com/watch?v=Sigb2FBa1jM' },
+		},
+	},
+	["Mirror Temple B - Room b-02_north-west"] = {
+		["Mirror Temple B - Room b-02_north"] = {
+			{ 3, { 'custom_green', 'split_interactables_none', 'crouch', 'l_climb', 'ur_dash' }, 'https://www.youtube.com/watch?v=Sigb2FBa1jM' },
+			{ 3, { 'custom_green', 'split_interactables_per_level', 'crouch', 'l_climb', 'ur_dash' }, 'https://www.youtube.com/watch?v=Sigb2FBa1jM' },
+			{ 3, { 'custom_green', 'split_interactables_per_level_and_side', 'crouch', 'l_climb', 'ur_dash' }, 'https://www.youtube.com/watch?v=Sigb2FBa1jM' },
+			{ 3, { 'custom_green', 'split_interactables_per_side', 'crouch', 'l_climb', 'ur_dash' }, 'https://www.youtube.com/watch?v=Sigb2FBa1jM' },
+		},
+	},
+	["Old Site B - Room 00_west"] = {
+		["Old Site B - Room 00_east"] = {
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'any_dash_u_ur', 'dream_blocks', 'r_dash' }, 'https://www.youtube.com/watch?v=cJRK61opt7U' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'any_dash_u_ur', 'oldsite-dream_blocks', 'r_dash' }, 'https://www.youtube.com/watch?v=cJRK61opt7U' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'any_dash_u_ur', 'oldsiteb-dream_blocks', 'r_dash' }, 'https://www.youtube.com/watch?v=cJRK61opt7U' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'any_dash_u_ur', 'b-dream_blocks', 'r_dash' }, 'https://www.youtube.com/watch?v=cJRK61opt7U' },
+		},
+	},
+	["Old Site B - Room 01_west"] = {
+		["Old Site B - Room 01_east"] = {
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=gCW76AFboK8' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'oldsite-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=gCW76AFboK8' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'oldsiteb-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=gCW76AFboK8' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'b-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=gCW76AFboK8' },
+		},
+	},
+	["Old Site B - Room 01b_west"] = {
+		["Old Site B - Room 01b_east"] = {
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'dream_blocks', 'r_dash' }, 'https://www.youtube.com/watch?v=utXpmv5aT2k' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'r_climb' }, 'https://www.youtube.com/watch?v=gxXXX2T4f1M' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'oldsite-dream_blocks', 'r_dash' }, 'https://www.youtube.com/watch?v=utXpmv5aT2k' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'r_climb' }, 'https://www.youtube.com/watch?v=gxXXX2T4f1M' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'oldsiteb-dream_blocks', 'r_dash' }, 'https://www.youtube.com/watch?v=utXpmv5aT2k' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'r_climb' }, 'https://www.youtube.com/watch?v=gxXXX2T4f1M' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'b-dream_blocks', 'r_dash' }, 'https://www.youtube.com/watch?v=utXpmv5aT2k' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'r_climb' }, 'https://www.youtube.com/watch?v=gxXXX2T4f1M' },
+		},
+	},
+	["Old Site B - Room 02_west"] = {
+		["Old Site B - Room 02_east"] = {
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'any_dash_u_ur', 'dash_refills', 'dream_blocks', 'r_climb', 'r_dash' }, 'https://www.youtube.com/watch?v=mGL_PN5Zm_c' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'any_dash_u_ur', 'oldsite-dash_refills', 'oldsite-dream_blocks', 'r_climb', 'r_dash' }, 'https://www.youtube.com/watch?v=mGL_PN5Zm_c' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'any_dash_u_ur', 'oldsiteb-dash_refills', 'oldsiteb-dream_blocks', 'r_climb', 'r_dash' }, 'https://www.youtube.com/watch?v=mGL_PN5Zm_c' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'any_dash_u_ur', 'b-dash_refills', 'b-dream_blocks', 'r_climb', 'r_dash' }, 'https://www.youtube.com/watch?v=mGL_PN5Zm_c' },
+		},
+	},
+	["Old Site B - Room 03_west"] = {
+		["Old Site B - Room 03_east"] = {
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'any_dash_u_ul', 'coins', 'dr_dash', 'dream_blocks', 'l_dash', 'r_dash' }, 'https://www.youtube.com/watch?v=87bkq0n19PI' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'any_dash_u_ul', 'dr_dash', 'l_dash', 'oldsite-coins', 'oldsite-dream_blocks', 'r_dash' }, 'https://www.youtube.com/watch?v=87bkq0n19PI' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'any_dash_u_ul', 'dr_dash', 'l_dash', 'oldsiteb-coins', 'oldsiteb-dream_blocks', 'r_dash' }, 'https://www.youtube.com/watch?v=87bkq0n19PI' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'any_dash_u_ul', 'b-coins', 'b-dream_blocks', 'dr_dash', 'l_dash', 'r_dash' }, 'https://www.youtube.com/watch?v=87bkq0n19PI' },
+		},
+	},
+	["Old Site B - Room 05_bottom"] = {
+		["Old Site B - Room 05_top"] = {
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'dash_refills', 'dream_blocks', 'l_dash', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=cVHFeLhnN7E' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'dream_blocks', 'l_dash', 'r_climb', 'r_dash', 'u_dash', 'ul_dash' }, 'https://www.youtube.com/watch?v=PxgMrGBNvQA' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'l_dash', 'oldsite-dash_refills', 'oldsite-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=cVHFeLhnN7E' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'l_dash', 'oldsite-dream_blocks', 'r_climb', 'r_dash', 'u_dash', 'ul_dash' }, 'https://www.youtube.com/watch?v=PxgMrGBNvQA' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'l_dash', 'oldsiteb-dash_refills', 'oldsiteb-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=cVHFeLhnN7E' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'l_dash', 'oldsiteb-dream_blocks', 'r_climb', 'r_dash', 'u_dash', 'ul_dash' }, 'https://www.youtube.com/watch?v=PxgMrGBNvQA' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'b-dash_refills', 'b-dream_blocks', 'l_dash', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=cVHFeLhnN7E' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'b-dream_blocks', 'l_dash', 'r_climb', 'r_dash', 'u_dash', 'ul_dash' }, 'https://www.youtube.com/watch?v=PxgMrGBNvQA' },
+		},
+	},
+	["Old Site B - Room 08b_west"] = {
+		["Old Site B - Room 08b_east"] = {
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'any_dash_d_dr', 'dream_blocks', 'u_dash' }, 'https://www.youtube.com/watch?v=z8zCp_G5UWw' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'any_dash_d_dr', 'oldsite-dream_blocks', 'u_dash' }, 'https://www.youtube.com/watch?v=z8zCp_G5UWw' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'any_dash_d_dr', 'oldsiteb-dream_blocks', 'u_dash' }, 'https://www.youtube.com/watch?v=z8zCp_G5UWw' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'any_dash_d_dr', 'b-dream_blocks', 'u_dash' }, 'https://www.youtube.com/watch?v=z8zCp_G5UWw' },
+		},
+	},
+	["Old Site B - Room 09_west"] = {
+		["Old Site B - Room 09_east"] = {
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=x1lYdtHXZVY' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'oldsite-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=x1lYdtHXZVY' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'oldsiteb-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=x1lYdtHXZVY' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'b-dream_blocks', 'r_dash', 'u_dash' }, 'https://www.youtube.com/watch?v=x1lYdtHXZVY' },
+		},
+	},
+	["Old Site B - Room end_west"] = {
+		["Old Site B - Room end_goal"] = {
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_none', 'any_dash_u_ul_ur', 'blue_cassette_blocks', 'dash_refills' }, 'https://www.youtube.com/watch?v=9jJDScQ6aqM' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level', 'any_dash_u_ul_ur', 'oldsite-blue_cassette_blocks', 'oldsite-dash_refills' }, 'https://www.youtube.com/watch?v=9jJDScQ6aqM' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_level_and_side', 'any_dash_u_ul_ur', 'oldsiteb-blue_cassette_blocks', 'oldsiteb-dash_refills' }, 'https://www.youtube.com/watch?v=9jJDScQ6aqM' },
+			{ 2, { 'logic_difficulty_vanilla', 'split_interactables_per_side', 'any_dash_u_ul_ur', 'b-blue_cassette_blocks', 'b-dash_refills' }, 'https://www.youtube.com/watch?v=9jJDScQ6aqM' },
+		},
+	},
+	["The Summit A - Room d-01b_west"] = {
+		["The Summit A - Room d-01b_east"] = {
+			{ 4, { 'custom_yellow', 'split_interactables_none' }, 'https://www.youtube.com/watch?v=wZMW1nDw45Y' },
+			{ 4, { 'custom_yellow', 'split_interactables_per_level' }, 'https://www.youtube.com/watch?v=wZMW1nDw45Y' },
+			{ 4, { 'custom_yellow', 'split_interactables_per_level_and_side' }, 'https://www.youtube.com/watch?v=wZMW1nDw45Y' },
+			{ 4, { 'custom_yellow', 'split_interactables_per_side' }, 'https://www.youtube.com/watch?v=wZMW1nDw45Y' },
+		},
+	},
+	["The Summit A - Room e-08_south"] = {
+		["The Summit A - Room e-08_east"] = {
+			{ 4, { 'custom_yellow', 'split_interactables_none', 'r_climb' }, 'https://www.youtube.com/watch?v=ycbuytUzU2o' },
+			{ 4, { 'custom_yellow', 'split_interactables_per_level', 'r_climb' }, 'https://www.youtube.com/watch?v=ycbuytUzU2o' },
+			{ 4, { 'custom_yellow', 'split_interactables_per_level_and_side', 'r_climb' }, 'https://www.youtube.com/watch?v=ycbuytUzU2o' },
+			{ 4, { 'custom_yellow', 'split_interactables_per_side', 'r_climb' }, 'https://www.youtube.com/watch?v=ycbuytUzU2o' },
+		},
+	},
+	["Reflection A - Room 4_south"] = {
+		["Reflection A - Room 4_north-west"] = {
+			{ 4, { 'custom_yellow', 'split_interactables_none', 'crouch' }, 'https://www.youtube.com/watch?v=WlVTnpRAAss' },
+			{ 4, { 'custom_yellow', 'split_interactables_per_level', 'crouch' }, 'https://www.youtube.com/watch?v=WlVTnpRAAss' },
+			{ 4, { 'custom_yellow', 'split_interactables_per_level_and_side', 'crouch' }, 'https://www.youtube.com/watch?v=WlVTnpRAAss' },
+			{ 4, { 'custom_yellow', 'split_interactables_per_side', 'crouch' }, 'https://www.youtube.com/watch?v=WlVTnpRAAss' },
+		},
+	},
+	["Golden Ridge B - Room b-00_west"] = {
+		["Golden Ridge B - Room b-00_east"] = {
+			{ 3, { 'custom_green', 'split_interactables_none', 'r_climb', 'r_dash' }, 'https://www.youtube.com/watch?v=_46U2kObF0U' },
+			{ 3, { 'custom_green', 'split_interactables_per_level', 'r_climb', 'r_dash' }, 'https://www.youtube.com/watch?v=_46U2kObF0U' },
+			{ 3, { 'custom_green', 'split_interactables_per_level_and_side', 'r_climb', 'r_dash' }, 'https://www.youtube.com/watch?v=_46U2kObF0U' },
+			{ 3, { 'custom_green', 'split_interactables_per_side', 'r_climb', 'r_dash' }, 'https://www.youtube.com/watch?v=_46U2kObF0U' },
 		},
 	},
 }
