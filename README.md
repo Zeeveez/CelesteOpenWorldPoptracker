@@ -48,7 +48,7 @@ A PopTracker pack for the [Celeste (Open World) Archipelago Randomizer](https://
     - Hint tab to provide quick access to hints
     - Logic Directory variant lists all logic by room for querying/debugging (1080p screen minimum recommended)
     - Explain feature highlights routes to locations and provides videos to show required tricks
-        - Mouse over a location on a checkpoint map to show the tooltip, and then click on the icon under the "Explain: &lt;Location Name&gt;"
+        - Mouse over a location on a checkpoint map to show the tooltip, and then click on the icon under the "Explain: &lt;Location Name&gt;" heading
         - PopTracker will automatically navigate to the Explanation tab showing the route to the given location (max the last 20 steps), the last step is the step at the bottom of the list
         - A video link may be provided that can be clicked on to open a YouTube (or similar) video to show the lowest difficulty trick that you have all required items to perform
 
