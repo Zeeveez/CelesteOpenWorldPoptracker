@@ -47,16 +47,12 @@ A PopTracker pack for the [Celeste (Open World) Archipelago Randomizer](https://
     - Recent item feed shows a selection of your most recently received items
     - Hint tab to provide quick access to hints
     - Logic Directory variant lists all logic by room for querying/debugging (1080p screen minimum recommended)
-    - Explain feature highlights routes to locations and provides videos to show required tricks (see How to use Explain)
+    - Explain feature highlights routes to locations and provides videos to show required tricks
+        - Mouse over a location on a checkpoint map to show the tooltip, and then click on the icon under the "Explain: &lt;Location Name&gt;"
+        - PopTracker will automatically navigate to the Explanation tab showing the route to the given location (max the last 20 steps), the last step is the step at the bottom of the list
+        - A video link may be provided that can be clicked on to open a YouTube (or similar) video to show the lowest difficulty trick that you have all required items to perform
 
-### How to use Explain
-- Click on the Explain button under Map Controls
-- Mouse over a location on the map
-- In the section list tooltip, click on an individual location's icon
-- PopTracker will automatically navigate to the Explanation tab showing the route to the given location (max the last 20 steps), the last step is the step at the bottom of the list
-- A video link may be provided that can be clicked on to open a youtube (or similar) video to show the lowest difficulty trick that you have all required items to perform
-
-#### Caveats
+### Explain Caveats
 
 - Explain will always try to provide a video if it has one available, note that because of this there may be easier routes (for example, developer intended or vanilla movement logic difficulty routes), however there simply isn't another video available. This is primarily intended for less obvious tricks and so the assumption is that videos of clear routes are likely not needed.
 - Does not take into account Smart Keys or Smart Gems. In those cases, as keys/gems persist, you can use explain on the key locations to get the items before using explain to get any item that requires them.
@@ -95,14 +91,14 @@ A PopTracker pack for the [Celeste (Open World) Archipelago Randomizer](https://
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/collectables/strawberry.png"/></td>
     <td>Strawberries Required</td>
-    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/show-out-of-logic.png"/></td>
+    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/show-out-of-logic.png"/></td>
     <td>Show Out of Logic</td>
   </tr>
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/chapters/7a.png"/>, etc.</td>
     <td>Goal</td>
     <td>Various</td>
-    <td>Show Custom Logic: <ul><li>Badeline: Vanilla Movement</li><li>Green: Easy</li><li>Yellow: Medium</li><li>Red: Hard</li><li>Purple: Brutal</li></td>
+    <td>Custom Logic Difficulty: <ul><li>Badeline: Vanilla Movement</li><li>Green: Easy</li><li>Yellow: Medium</li><li>Red: Hard</li><li>Purple: Brutal</li></td>
   </tr>
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/locked_door.png"/></td>
