@@ -189,7 +189,7 @@ A PopTracker pack for the [Celeste (Open World) Archipelago Randomizer](https://
   </tr>
   <tr>
     <th colspan="2">Item Settings</th>
-    <th colspan="2">Show Levels Settings</th>
+    <th colspan="2">Shown Levels Settings</th>
   </tr>
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/slot_data/split_interactables_none.png"/></td>
