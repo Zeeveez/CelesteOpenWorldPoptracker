@@ -115,78 +115,77 @@ A PopTracker pack for the [Celeste (Open World) Archipelago Randomizer](https://
   </tr>
   <tr>
     <th colspan="2">Chapter Access Settings</th>
-    <th colspan="2">Layout Settings</th>
+    <th colspan="2">Visibility Settings</th>
   </tr>
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/chapters/b-sides.png"/></td>
     <td>Include B-Sides</td>
-    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/progress_graph/progress_graph.png"/></td>
-    <td>Show Progress Graph</td>
+    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/hide_cleared.png"/></td>
+    <td>Hide Cleared Locations</td>
   </tr>
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/chapters/c-sides.png"/></td>
     <td>Include C-Sides</td>
-    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/movement/movement.png"/></td>
-    <td>Show Movement</td>
+    <th colspan="2">Layout Settings</th>
   </tr>
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/chapters/8a.png"/></td>
     <td>Include Core</td>
-    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/items/items.png"/></td>
-    <td>Show Items</td>
+    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/progress_graph/progress_graph.png"/></td>
+    <td>Show Progress Graph</td>
   </tr>
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/chapters/9.png"/></td>
     <td>Include Farewell</td>
-    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/checkpoint/checkpoint.png"/></td>
-    <td>Show Checkpoints</td>
+    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/movement/movement.png"/></td>
+    <td>Show Movement</td>
   </tr>
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/collectables/golden_strawberry.png"/></td>
     <td>Include Goldens and Golden Amnesty</td>
-    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/keys_gems/keys_gems.png"/></td>
-    <td>Show Keys/Gems</td>
+    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/items/items.png"/></td>
+    <td>Show Items</td>
   </tr>
   <tr>
     <th colspan="2">*-sanity Settings</th>
-    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/progress/progress.png"/></td>
-    <td>Show Progress</td>
+    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/checkpoint/checkpoint.png"/></td>
+    <td>Show Checkpoints</td>
   </tr>
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/carsanity.png"/></td>
     <td>Enable Carsanity</td>
-    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/goal/goal.png"/></td>
-    <td>Show Goal</td>
+    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/keys_gems/keys_gems.png"/></td>
+    <td>Show Keys/Gems</td>
   </tr>
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/roomsanity.png"/></td>
     <td>Enable Roomsanity</td>
-    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/sanities/sanities.png"/></td>
-    <td>Show *-sanities</td>
+    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/progress/progress.png"/></td>
+    <td>Show Progress</td>
   </tr>
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/keys_gems/key.png"/></td>
     <td>Enable Keysanity</td>
-    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/recent_items/recent_items.png"/></td>
-    <td>Show Recent Item Feed</td>
+    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/goal/goal.png"/></td>
+    <td>Show Goal</td>
   </tr>
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/keys_gems/gem-1.png"/></td>
     <td>Enable Gemsanity</td>
-    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/map_controls/map_controls.png"/></td>
-    <td>Show Map Controls</td>
+    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/sanities/sanities.png"/></td>
+    <td>Show *-sanities</td>
   </tr>
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/binos.png"/></td>
     <td>Enable Binosanity</td>
-    <td></td>
-    <td></td>
+    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/recent_items/recent_items.png"/></td>
+    <td>Show Recent Item Feed</td>
   </tr>
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/checkpoint.png"/></td>
     <td>Enable Checkpointsanity</td>
-    <td></td>
-    <td></td>
+    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/tracker_settings/map_controls/map_controls.png"/></td>
+    <td>Show Map Controls</td>
   </tr>
   <tr>
     <th colspan="2">Item Settings</th>
