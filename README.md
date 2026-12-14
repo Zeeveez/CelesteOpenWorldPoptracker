@@ -189,20 +189,19 @@ A PopTracker pack for the [Celeste (Open World) Archipelago Randomizer](https://
   </tr>
   <tr>
     <th colspan="2">Item Settings</th>
-    <td></td>
-    <td></td>
+    <th colspan="2">Show Levels Settings</th>
   </tr>
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/slot_data/split_interactables_none.png"/></td>
     <td>Split Interactables</td>
-    <td></td>
-    <td></td>
+    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/chapters/1a.png"/>, etc.</td>
+    <td>Show Level Locations (Right Click to Hide)</td>
   </tr>
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/movement/dash.png"/></td>
     <td>Dash Shuffle</td>
-    <td></td>
-    <td></td>
+    <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/chapters/exclude_1a.png"/>, etc.</td>
+    <td>Hide Level Locations (Left Click to Show)</td>
   </tr>
   <tr>
     <td><img width="50" src="https://github.com/Zeeveez/CelesteOpenWorldPoptracker/blob/master/images/icons/items/movement/climb.png"/></td>
