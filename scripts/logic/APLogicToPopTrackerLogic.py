@@ -461,18 +461,30 @@ with open('./scripts/logic/custom_logic.csv', newline='') as csvfile:
 sort_logic(logic)
 
 with open('./scripts/logic/access_logic.lua','w') as f:
-    f.write('LOCATION_ACCESS_LOGIC = {\n')
-    for room in logic:
-        f.write(f'\t["{room}"] = {{\n')
-        for source in logic[room]:
-            f.write(f'\t\t{{ "{source}", {str(logic[room][source])
-                .replace('[','{ ')
-                .replace(']',' }')
-                .replace('{ { \'', '{\n\t\t\t{ \'')
-                .replace('}, {', '},\n\t\t\t{')
-                .replace('\' } }', '\' }\n\t\t}')} }},\n')
-        f.write(f'\t}},\n')
-    f.write(f'}}')
+    with open('./scripts/logic/logic_graph.dot','w') as v:
+        f.write('LOCATION_ACCESS_LOGIC = {\n')
+        v.write('digraph { \n')
+        for room in logic:
+            f.write(f'\t["{room}"] = {{\n')
+            for dest in logic[room]:
+                f.write(f'\t\t{{ "{dest}", {str(logic[room][dest])
+                    .replace('[','{ ')
+                    .replace(']',' }')
+                    .replace('{ { \'', '{\n\t\t\t{ \'')
+                    .replace('}, {', '},\n\t\t\t{')
+                    .replace('\' } }', '\' }\n\t\t}')} }},\n')
+                if len(logic[room][dest]) and len(logic[room][dest][0]):
+                    for rule in logic[room][dest]:
+                        if 'split_interactables_none' in rule:
+                            v.write(f'\t"{room}" -> "{dest}"')
+                            #v.write(f'[label="{'\n'.join(list(set(rule) - {'split_interactables_none'}))}"]')
+                            v.write(f'\n')
+                else:
+                    v.write(f'\t"{room}" -> "{dest}"')
+                    v.write(f'\n')
+            f.write(f'\t}},\n')
+        f.write(f'}}')
+        v.write('}')
 
 with open('./scripts/logic/video_links.lua','w') as f:
     f.write('VIDEO_LINKS = {\n')

@@ -8149,8 +8149,8 @@ VIDEO_LINKS = {
 			{ 4, { 'custom_yellow', 'split_interactables_per_side', 'r_climb' }, 'https://www.youtube.com/watch?v=ycbuytUzU2o' },
 		},
 	},
-	["Reflection A - Room 4_south"] = {
-		["Reflection A - Room 4_north-west"] = {
+	["Reflection A - Room 04_south"] = {
+		["Reflection A - Room 04_north-west"] = {
 			{ 4, { 'custom_yellow', 'split_interactables_none', 'crouch' }, 'https://www.youtube.com/watch?v=WlVTnpRAAss' },
 			{ 4, { 'custom_yellow', 'split_interactables_per_level', 'crouch' }, 'https://www.youtube.com/watch?v=WlVTnpRAAss' },
 			{ 4, { 'custom_yellow', 'split_interactables_per_level_and_side', 'crouch' }, 'https://www.youtube.com/watch?v=WlVTnpRAAss' },

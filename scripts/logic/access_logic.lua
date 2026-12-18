@@ -22510,6 +22510,10 @@ LOCATION_ACCESS_LOGIC = {
 			{ 'logic_difficulty_vanilla', 'split_interactables_per_side', 'any_dash_u_ur' }
 		} },
 		{ "Reflection A - Room 04_north-west", {
+			{ 'custom_yellow', 'split_interactables_none', 'crouch' },
+			{ 'custom_yellow', 'split_interactables_per_level', 'crouch' },
+			{ 'custom_yellow', 'split_interactables_per_level_and_side', 'crouch' },
+			{ 'custom_yellow', 'split_interactables_per_side', 'crouch' },
 			{ 'logic_difficulty_assist', 'split_interactables_none', 'any_dash_l_u_ul' },
 			{ 'logic_difficulty_assist', 'split_interactables_per_level', 'any_dash_l_u_ul' },
 			{ 'logic_difficulty_assist', 'split_interactables_per_level_and_side', 'any_dash_l_u_ul' },
@@ -42584,14 +42588,6 @@ LOCATION_ACCESS_LOGIC = {
 			{ 'custom_green', 'split_interactables_per_level', 'crouch', 'dl_dash' },
 			{ 'custom_green', 'split_interactables_per_level_and_side', 'crouch', 'dl_dash' },
 			{ 'custom_green', 'split_interactables_per_side', 'crouch', 'dl_dash' }
-		} },
-	},
-	["Reflection A - Room 4_south"] = {
-		{ "Reflection A - Room 4_north-west", {
-			{ 'custom_yellow', 'split_interactables_none', 'crouch' },
-			{ 'custom_yellow', 'split_interactables_per_level', 'crouch' },
-			{ 'custom_yellow', 'split_interactables_per_level_and_side', 'crouch' },
-			{ 'custom_yellow', 'split_interactables_per_side', 'crouch' }
 		} },
 	},
 }

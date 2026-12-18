@@ -1481,6 +1481,6 @@ level,from_room,from_region,to_room,to_region,items,difficulty,blockers,dangerou
 2B,end,west,end,goal,"any_dash_u_ul_ur,blue_cassette_blocks,dash_refills",2,,FALSE,FALSE,,,FALSE,TRUE,https://www.youtube.com/watch?v=9jJDScQ6aqM,Generated from apworld logic for vanilla movement clips;,zeeveez,
 7A,d-01b,west,d-01b,east,,4,,FALSE,FALSE,,,FALSE,FALSE,https://www.youtube.com/watch?v=wZMW1nDw45Y,1 ckick,vinheim,Zeeveez
 7A,e-08,south,e-08,east,r_climb,4,,FALSE,FALSE,,,FALSE,FALSE,https://www.youtube.com/watch?v=ycbuytUzU2o,"Not sure if a chain of 2 qualifies for red. If not, it's yellow - Made yellow - Zeeveez",vinheim,Zeeveez
-6A,4,south,4,north-west,crouch,4,,FALSE,FALSE,,,FALSE,FALSE,https://www.youtube.com/watch?v=WlVTnpRAAss,"maybe green ool? neutral ckicks are usually in gm maps, but there's no tight timings here",vinheim,Zeeveez
+6A,04,south,04,north-west,crouch,4,,FALSE,FALSE,,,FALSE,FALSE,https://www.youtube.com/watch?v=WlVTnpRAAss,"maybe green ool? neutral ckicks are usually in gm maps, but there's no tight timings here",vinheim,Zeeveez
 4B,b-00,west,b-00,east,"r_dash,r_climb",3,,FALSE,FALSE,,,FALSE,FALSE,https://www.youtube.com/watch?v=_46U2kObF0U,wind greatly assists the esuper,vinheim,Zeeveez
 1A,9,west,9,Strawberry,"ul_dash,l_climb",5,,FALSE,FALSE,,,FALSE,FALSE,https://www.youtube.com/watch?v=Bo0KQL4fUeQ,multiple spike jumps,vinheim,Zeeveez
