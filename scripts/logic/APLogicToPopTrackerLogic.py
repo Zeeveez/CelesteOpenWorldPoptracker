@@ -473,15 +473,19 @@ with open('./scripts/logic/access_logic.lua','w') as f:
                     .replace('{ { \'', '{\n\t\t\t{ \'')
                     .replace('}, {', '},\n\t\t\t{')
                     .replace('\' } }', '\' }\n\t\t}')} }},\n')
+
+                if room == '<levelselect>':
+                    continue
                 if len(logic[room][dest]) and len(logic[room][dest][0]):
                     for rule in logic[room][dest]:
-                        if 'split_interactables_none' in rule:
+                        if 'split_interactables_per_level' not in rule and 'split_interactables_per_side' not in rule and 'split_interactables_per_level_and_side' not in rule:
                             v.write(f'\t"{room}" -> "{dest}"')
                             #v.write(f'[label="{'\n'.join(list(set(rule) - {'split_interactables_none'}))}"]')
                             v.write(f'\n')
                 else:
-                    v.write(f'\t"{room}" -> "{dest}"')
-                    v.write(f'\n')
+                    if not 'Room' in dest or (dest.split('_')[-1] in {'west','south-east','bottom','east','south-west','north-west','center','north-east','south','top','north','phone','north-door','strawberry','south-east-door','main','north-north-east','north-north-west','south-center','mirror','west-door','breaker','south-west-door','north-west-door','goal','east-lower','north-east-door','car-nook','moonberry'} or dest.split(' ')[-1] in {'Strawberry','Cassette','Crystal Heart','Strawberry 1','Strawberry 2','Binoculars','Level Clear','Hallway Key 1','Front Door Key','Depths Key','Search Key 3','Binoculars 2','2500 M Key','Power Source Key 3','Power Source Key 4','Power Source Key 2','Power Source Key 1','Power Source Key 5','Binoculars 3'}):
+                        v.write(f'\t"{room}" -> "{dest}"')
+                        v.write(f'\n')
             f.write(f'\t}},\n')
         f.write(f'}}')
         v.write('}')
