@@ -3,96 +3,207 @@
         "type": "tabbed",
         "tabs": [
             {
-                "title": "Start",
+                "title": "Normal",
                 "content": {
-                    "type": "dock",
-                    "content": [
+                    "type": "tabbed",
+                    "tabs": [
                         {
-                            "type": "layout",
-                            "dock": "top",
-                            "key": "map_items_5a"
+                            "title": "Start",
+                            "content": {
+                                "type": "dock",
+                                "content": [
+                                    {
+                                        "type": "layout",
+                                        "dock": "top",
+                                        "key": "map_items_5a"
+                                    },
+                                    {
+                                        "type": "map",
+                                        "maps": [
+                                            "5_a_0"
+                                        ]
+                                    }
+                                ]
+                            }
                         },
                         {
-                            "type": "map",
-                            "maps": [
-                                "5_a_0"
-                            ]
+                            "title": "Depths",
+                            "content": {
+                                "type": "dock",
+                                "content": [
+                                    {
+                                        "type": "layout",
+                                        "dock": "top",
+                                        "key": "map_items_5a"
+                                    },
+                                    {
+                                        "type": "map",
+                                        "maps": [
+                                            "5_a_1"
+                                        ]
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Unravelling",
+                            "content": {
+                                "type": "dock",
+                                "content": [
+                                    {
+                                        "type": "layout",
+                                        "dock": "top",
+                                        "key": "map_items_5a"
+                                    },
+                                    {
+                                        "type": "map",
+                                        "maps": [
+                                            "5_a_2"
+                                        ]
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Search",
+                            "content": {
+                                "type": "dock",
+                                "content": [
+                                    {
+                                        "type": "layout",
+                                        "dock": "top",
+                                        "key": "map_items_5a"
+                                    },
+                                    {
+                                        "type": "map",
+                                        "maps": [
+                                            "5_a_3"
+                                        ]
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Rescue",
+                            "content": {
+                                "type": "dock",
+                                "content": [
+                                    {
+                                        "type": "layout",
+                                        "dock": "top",
+                                        "key": "map_items_5a"
+                                    },
+                                    {
+                                        "type": "map",
+                                        "maps": [
+                                            "5_a_4"
+                                        ]
+                                    }
+                                ]
+                            }
                         }
                     ]
                 }
             },
             {
-                "title": "Depths",
+                "title": "Lit",
                 "content": {
-                    "type": "dock",
-                    "content": [
+                    "type": "tabbed",
+                    "tabs": [
                         {
-                            "type": "layout",
-                            "dock": "top",
-                            "key": "map_items_5a"
+                            "title": "Start",
+                            "content": {
+                                "type": "dock",
+                                "content": [
+                                    {
+                                        "type": "layout",
+                                        "dock": "top",
+                                        "key": "map_items_5a"
+                                    },
+                                    {
+                                        "type": "map",
+                                        "maps": [
+                                            "5_a_0_lit"
+                                        ]
+                                    }
+                                ]
+                            }
                         },
                         {
-                            "type": "map",
-                            "maps": [
-                                "5_a_1"
-                            ]
-                        }
-                    ]
-                }
-            },
-            {
-                "title": "Unravelling",
-                "content": {
-                    "type": "dock",
-                    "content": [
-                        {
-                            "type": "layout",
-                            "dock": "top",
-                            "key": "map_items_5a"
+                            "title": "Depths",
+                            "content": {
+                                "type": "dock",
+                                "content": [
+                                    {
+                                        "type": "layout",
+                                        "dock": "top",
+                                        "key": "map_items_5a"
+                                    },
+                                    {
+                                        "type": "map",
+                                        "maps": [
+                                            "5_a_1_lit"
+                                        ]
+                                    }
+                                ]
+                            }
                         },
                         {
-                            "type": "map",
-                            "maps": [
-                                "5_a_2"
-                            ]
-                        }
-                    ]
-                }
-            },
-            {
-                "title": "Search",
-                "content": {
-                    "type": "dock",
-                    "content": [
-                        {
-                            "type": "layout",
-                            "dock": "top",
-                            "key": "map_items_5a"
+                            "title": "Unravelling",
+                            "content": {
+                                "type": "dock",
+                                "content": [
+                                    {
+                                        "type": "layout",
+                                        "dock": "top",
+                                        "key": "map_items_5a"
+                                    },
+                                    {
+                                        "type": "map",
+                                        "maps": [
+                                            "5_a_2_lit"
+                                        ]
+                                    }
+                                ]
+                            }
                         },
                         {
-                            "type": "map",
-                            "maps": [
-                                "5_a_3"
-                            ]
-                        }
-                    ]
-                }
-            },
-            {
-                "title": "Rescue",
-                "content": {
-                    "type": "dock",
-                    "content": [
-                        {
-                            "type": "layout",
-                            "dock": "top",
-                            "key": "map_items_5a"
+                            "title": "Search",
+                            "content": {
+                                "type": "dock",
+                                "content": [
+                                    {
+                                        "type": "layout",
+                                        "dock": "top",
+                                        "key": "map_items_5a"
+                                    },
+                                    {
+                                        "type": "map",
+                                        "maps": [
+                                            "5_a_3_lit"
+                                        ]
+                                    }
+                                ]
+                            }
                         },
                         {
-                            "type": "map",
-                            "maps": [
-                                "5_a_4"
-                            ]
+                            "title": "Rescue",
+                            "content": {
+                                "type": "dock",
+                                "content": [
+                                    {
+                                        "type": "layout",
+                                        "dock": "top",
+                                        "key": "map_items_5a"
+                                    },
+                                    {
+                                        "type": "map",
+                                        "maps": [
+                                            "5_a_4_lit"
+                                        ]
+                                    }
+                                ]
+                            }
                         }
                     ]
                 }

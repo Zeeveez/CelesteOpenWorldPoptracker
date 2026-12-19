@@ -24,6 +24,13 @@
                 "y": 973,
                 "size": 68,
                 "shape": "diamond"
+            },
+            {
+                "map": "5_a_1_lit",
+                "x": 34,
+                "y": 973,
+                "size": 68,
+                "shape": "diamond"
             }
         ]
     },
@@ -48,6 +55,13 @@
         "map_locations": [
             {
                 "map": "5_a_2",
+                "x": 137,
+                "y": 142,
+                "size": 68,
+                "shape": "diamond"
+            },
+            {
+                "map": "5_a_2_lit",
                 "x": 137,
                 "y": 142,
                 "size": 68,
@@ -80,6 +94,13 @@
                 "y": 1205,
                 "size": 38,
                 "shape": "diamond"
+            },
+            {
+                "map": "5_a_3_lit",
+                "x": 1295,
+                "y": 1205,
+                "size": 38,
+                "shape": "diamond"
             }
         ]
     },
@@ -104,6 +125,13 @@
         "map_locations": [
             {
                 "map": "5_a_4",
+                "x": 94,
+                "y": 119,
+                "size": 68,
+                "shape": "diamond"
+            },
+            {
+                "map": "5_a_4_lit",
                 "x": 94,
                 "y": 119,
                 "size": 68,

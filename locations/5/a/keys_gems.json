@@ -24,6 +24,13 @@
                 "y": 454,
                 "size": 62,
                 "shape": "trapezoid"
+            },
+            {
+                "map": "5_a_0_lit",
+                "x": 3119,
+                "y": 454,
+                "size": 62,
+                "shape": "trapezoid"
             }
         ]
     },
@@ -48,6 +55,13 @@
         "map_locations": [
             {
                 "map": "5_a_1",
+                "x": 1207,
+                "y": 498,
+                "size": 68,
+                "shape": "trapezoid"
+            },
+            {
+                "map": "5_a_1_lit",
                 "x": 1207,
                 "y": 498,
                 "size": 68,
@@ -80,6 +94,13 @@
                 "y": 519,
                 "size": 38,
                 "shape": "trapezoid"
+            },
+            {
+                "map": "5_a_3_lit",
+                "x": 519,
+                "y": 519,
+                "size": 38,
+                "shape": "trapezoid"
             }
         ]
     },
@@ -108,6 +129,13 @@
                 "y": 519,
                 "size": 38,
                 "shape": "trapezoid"
+            },
+            {
+                "map": "5_a_3_lit",
+                "x": 599,
+                "y": 519,
+                "size": 38,
+                "shape": "trapezoid"
             }
         ]
     },
@@ -132,6 +160,13 @@
         "map_locations": [
             {
                 "map": "5_a_3",
+                "x": 2015,
+                "y": 447,
+                "size": 38,
+                "shape": "trapezoid"
+            },
+            {
+                "map": "5_a_3_lit",
                 "x": 2015,
                 "y": 447,
                 "size": 38,

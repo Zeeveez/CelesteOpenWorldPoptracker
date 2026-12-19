@@ -24,6 +24,13 @@
                 "y": 1030,
                 "size": 68,
                 "shape": "trapezoid"
+            },
+            {
+                "map": "5_a_1_lit",
+                "x": 2066,
+                "y": 1030,
+                "size": 68,
+                "shape": "trapezoid"
             }
         ]
     }

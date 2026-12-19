@@ -28,5 +28,12 @@ for i in range(raw_data['chapterCount']):
                 'location_border_thickness': 2,
                 'img': f'images/maps/{i}/{i}_{side['id']}_{k}.jpg'
             })
+            if i == 5 and side['id'] == 'a':
+                chapter_maps.append({
+                    'name': f'{i}_{side['id']}_{k}_lit',
+                    'location_size': 25,
+                    'location_border_thickness': 2,
+                    'img': f'images/maps/{i}/{i}_{side['id']}_{k}_lit.jpg'
+                })
     with open(f'./maps/{i}.json','w') as f:
         f.write(json.dumps(chapter_maps, indent=4))

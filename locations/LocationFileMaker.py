@@ -317,6 +317,13 @@ def make_location_obj(row):
         'y': int((int(row['y']) + checkpoint_room_marker_offset + room_y) * checkpoint_map_scale_factor),
         'size': int(marker_size * checkpoint_map_zoom_factor)
     }]
+    if row['Chapter'] == '5' and row['Side'] == 'a':
+        location['map_locations'] += [{
+            'map': checkpoint_map + '_lit',
+            'x': int((int(row['x']) + checkpoint_room_marker_offset + room_x) * checkpoint_map_scale_factor),
+            'y': int((int(row['y']) + checkpoint_room_marker_offset + room_y) * checkpoint_map_scale_factor),
+            'size': int(marker_size * checkpoint_map_zoom_factor)
+        }]
 
     if level_map in MAP_SIZES:
         level_room_marker_offset = marker_offset * level_map_zoom_factor
